@@ -281,6 +281,8 @@ async def candidates(states, W, scope):
     targets = [t for t in catchup_targets(states) if t["selected"]]
     cands, universe_shows, universe_movies = [], set(), set()
     excluded = set(store.setting("excluded_universes", []))
+    chain_grades = {"e"} if scope == "e" else {"e", "r"}
+    chain_taken = set()
     for u in states:
         for i, it in enumerate(u["items"]):
             if it["tmdb"]:
@@ -289,6 +291,12 @@ async def candidates(states, W, scope):
                 continue
             if not (it["unlocked"] and not it["done"] and it["next"] and it["grade"] in draw_grades):
                 continue
+            # Follow the order: from the main chain only the first unseen title is offered
+            # (plus anything already started). Titles skipped earlier come back in order.
+            if it["grade"] in chain_grades and not it["started"]:
+                if u["id"] in chain_taken:
+                    continue
+                chain_taken.add(u["id"])
             n = it["next"]
             reasons, w = [], 1.0
             if it["started"]:
