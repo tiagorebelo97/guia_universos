@@ -30,7 +30,8 @@ async def states(force=False):
 
 async def _warm():
     try:
-        await states(force=True)
+        st, _ = await states(force=True)
+        await G.check_arrivals(st)
         log.info("warm-up done")
     except Exception as ex:
         log.warning("warm-up failed: %s", ex)
@@ -93,7 +94,8 @@ async def api_toggle(b: Toggle):
 async def api_refresh():
     store.x("DELETE FROM cache WHERE k LIKE 'scrob:%' OR k='maint' OR k LIKE 'seerr:/movie/%' "
             "OR k LIKE 'seerr:/tv/%' OR k LIKE 'seerr:/discover/%'")
-    await states(force=True)
+    st, _ = await states(force=True)
+    await G.check_arrivals(st)
     return {"ok": True}
 
 
@@ -225,6 +227,7 @@ class Req(BaseModel):
     media_type: str
     tmdb: int
     seasons: list[int] | None = None
+    title: str | None = None
 
 
 @app.post("/api/request")
@@ -233,6 +236,7 @@ async def api_request(b: Req):
         await C.seerr_request(b.media_type, b.tmdb, b.seasons)
     except Exception as ex:
         raise HTTPException(502, str(ex))
+    G.record_request(b.media_type, b.tmdb, b.seasons, b.title)
     return {"ok": True}
 
 
@@ -255,3 +259,27 @@ async def api_match(b: Match):
     store.x("INSERT OR REPLACE INTO match VALUES (?,?,?,1,NULL)", (b.item_id, b.media_type, b.tmdb))
     _cache["states"] = None
     return {"ok": True}
+
+
+@app.get("/api/alerts")
+async def api_alerts():
+    rows = store.q("SELECT id, ts, title, detail, plex, read FROM alerts ORDER BY ts DESC LIMIT 60")
+    return {"alerts": rows, "unread": sum(1 for r in rows if not r["read"])}
+
+
+@app.post("/api/alerts/read")
+async def api_alerts_read():
+    store.x("UPDATE alerts SET read=1 WHERE read=0")
+    return {"ok": True}
+
+
+@app.get("/api/stats")
+async def api_stats(year: str | None = None):
+    hist = await C.scrob_history()
+    return G.stats(hist, year)
+
+
+@app.get("/api/achievements")
+async def api_achievements():
+    s, _ = await states()
+    return G.achievements(s)

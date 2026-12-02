@@ -93,3 +93,20 @@ a.btn{color:inherit}
 .toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:12px;z-index:30;font-size:15px}
 .cal-day{font:700 15px Archivo,sans-serif;margin:18px 0 6px}
 .kv{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;font-size:15px}
+.badge{display:inline-block;min-width:20px;height:20px;padding:0 6px;margin-left:6px;border-radius:999px;background:var(--accent);color:#fff;font-size:12px;line-height:20px;text-align:center;font-weight:600}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:16px 0}
+.stat b{display:block;font:800 clamp(30px,4vw,42px)/1 Archivo,sans-serif;letter-spacing:-.02em}
+.stat span{color:var(--mute);font-size:14px}
+.bars{display:grid;gap:6px}
+.barrow{display:grid;grid-template-columns:minmax(0,180px) minmax(0,1fr) auto;gap:10px;align-items:center;font-size:14px}
+.barrow i{display:block;height:12px;border-radius:6px;background:var(--accent)}
+.barrow .name{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.months{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:6px;align-items:end;height:140px;margin-top:8px}
+.months div{background:var(--accent);border-radius:4px 4px 0 0;min-height:2px;position:relative}
+.mlabels{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:6px;font-size:12px;color:var(--mute);text-align:center;margin-top:4px}
+.medals{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px;margin-top:10px}
+.medal{border:1px solid var(--rule);border-radius:12px;padding:10px 12px;background:var(--panel);font-size:14px}
+.medal.on{border-color:var(--c);background:color-mix(in srgb,var(--c) 12%,var(--panel))}
+.medal b{display:block;font-size:15px}
+.medal .bar{height:6px;border-radius:3px;background:var(--rule);overflow:hidden;margin-top:6px}
+.medal .bar i{display:block;height:100%;background:var(--c)}

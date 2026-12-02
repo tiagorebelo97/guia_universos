@@ -23,6 +23,8 @@ App para o ServerRebelo (Unraid) com a ordem ideal, sem spoilers, para ver 21 un
   - "Pedir o que falta" calcula os GB e compara com o espaço livre antes de pedir.
   - Podes corrigir correspondências erradas do TMDB.
 - **Calendário:** Sonarr, Radarr e as estreias dos universos. Tem um link `.ics` para subscrever no telemóvel.
+- **Novidades:** o que chegou ao Plex (pedidos feitos na app, títulos dos universos, novas temporadas do que tens a meio), com contador no separador.
+- **Estatísticas:** o teu ano (horas, episódios, filmes, séries do ano, horas por mês, maior maratona, recorde de dias seguidos) e conquistas por universo e por saga.
 - **Abandonadas:** séries paradas há mais de 60 dias, com duas opções: retomar, ou desistir (marca como abandonada no Scrob).
 
 ## Fontes de dados

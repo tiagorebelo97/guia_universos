@@ -22,11 +22,12 @@ const hm = m => m >= 60 ? `${Math.floor(m/60)} h${m%60 ? ' ' + (m%60) + ' min' :
 const endsAt = m => { const d = new Date(Date.now() + m*60000); return d.toTimeString().slice(0,5) };
 
 // ---------------------------------------------------------------- tabs
-const tabs = {sortear, continuar, universos, calendario, abandonadas, definicoes};
+const tabs = {sortear, continuar, universos, novidades, calendario, abandonadas, estatisticas, definicoes};
 function route(){
   const [t, arg] = (location.hash.slice(1) || 'sortear').split('/');
   const fn = tabs[t] || sortear;
   document.querySelectorAll('#tabs button').forEach(b => b.setAttribute('aria-current', b.dataset.t === t ? 'page' : 'false'));
+  const cur = document.querySelector('#tabs [aria-current=page]'); if(cur) cur.scrollIntoView({block:'nearest', inline:'center'});
   view.innerHTML = '<p class="mute">A carregar…</p>';
   fn(arg).catch(err => view.innerHTML = `<div class="card"><h3>Algo falhou</h3><p class="mute">${esc(err.message)}</p><p class="small mute">Vê o separador Definições para o estado das ligações.</p></div>`);
 }
@@ -128,7 +129,7 @@ function showResult(c, pool){
   $('#synBtn').onclick = () => { $('#syn').hidden = !$('#syn').hidden; $('#synBtn').textContent = $('#syn').hidden ? 'Mostrar sinopse (pode ter spoilers)' : 'Esconder sinopse' };
   $('#again').onclick = draw;
   $('#nope').onclick = async () => { await api('snooze', {ukey: c.ukey, days: 3}); toast('Fora do sorteio durante 3 dias'); lastResult = null; draw() };
-  const rb = $('#reqBtn'); if(rb) rb.onclick = async () => { rb.disabled = true; try{ await api('request', {media_type: c.media_type, tmdb: c.tmdb, seasons: c.s != null ? [c.s] : null}); rb.textContent = 'Pedido ✓'; toast('Pedido enviado para o Seerr') }catch(err){ rb.disabled = false; toast('Erro: ' + err.message) } };
+  const rb = $('#reqBtn'); if(rb) rb.onclick = async () => { rb.disabled = true; try{ await api('request', {media_type: c.media_type, tmdb: c.tmdb, seasons: c.s != null ? [c.s] : null, title: c.title}); rb.textContent = 'Pedido ✓'; toast('Pedido enviado para o Seerr') }catch(err){ rb.disabled = false; toast('Erro: ' + err.message) } };
 }
 
 async function loadHist(){
@@ -196,7 +197,7 @@ function renderUniverse(){
   $('#reqAll').onclick = () => requestPlan(u);
   view.querySelectorAll('[data-req]').forEach(b => b.onclick = async () => {
     const it = u.items.find(i => i.id === b.dataset.req); b.disabled = true;
-    try{ await api('request', {media_type: it.media_type, tmdb: it.tmdb, seasons: it.media_type === 'tv' && it.seasons ? Array.from({length: it.seasons[1] - it.seasons[0] + 1}, (_, k) => it.seasons[0] + k) : null}); b.textContent = 'Pedido ✓' }catch(err){ b.disabled = false; toast('Erro: ' + err.message) }
+    try{ await api('request', {media_type: it.media_type, tmdb: it.tmdb, seasons: it.media_type === 'tv' && it.seasons ? Array.from({length: it.seasons[1] - it.seasons[0] + 1}, (_, k) => it.seasons[0] + k) : null, title: it.title}); b.textContent = 'Pedido ✓' }catch(err){ b.disabled = false; toast('Erro: ' + err.message) }
   });
   view.querySelectorAll('[data-fix]').forEach(b => b.onclick = () => fixMatch(b.dataset.fix, b.dataset.q));
 }
@@ -215,7 +216,7 @@ async function requestPlan(u){
       <div class="actions"><button class="btn primary" id="doReq">Pedir ${p.items.length} título(s)</button><button class="btn ghost" data-close>Cancelar</button></div>`;
     $('#doReq').onclick = async () => {
       const btn = $('#doReq'); btn.disabled = true; let ok = 0, fail = 0;
-      for(const i of p.items){ try{ await api('request', {media_type: i.media_type, tmdb: i.tmdb, seasons: i.seasons}); ok++ }catch(e){ fail++ } btn.textContent = `A pedir… ${ok + fail}/${p.items.length}` }
+      for(const i of p.items){ try{ await api('request', {media_type: i.media_type, tmdb: i.tmdb, seasons: i.seasons, title: i.title}); ok++ }catch(e){ fail++ } btn.textContent = `A pedir… ${ok + fail}/${p.items.length}` }
       $('#modal').hidden = true; toast(`${ok} pedido(s) enviados${fail ? ', ' + fail + ' falharam' : ''}`);
     };
   };
@@ -280,5 +281,55 @@ async function definicoes(){
   $('#ref').onclick = async () => { const b = $('#ref'); b.disabled = true; b.textContent = 'A atualizar…'; await api('refresh', {}); b.textContent = 'Atualizado ✓'; toast('Dados atualizados') };
 }
 
+// ---------------------------------------------------------------- novidades
+async function badge(){ try{ const d = await api('alerts'); const b = $('#badge'); b.textContent = d.unread; b.hidden = !d.unread }catch(e){} }
+async function novidades(){
+  const d = await api('alerts');
+  view.innerHTML = `<h2>Novidades</h2><p class="mute">O que chegou ao Plex: os teus pedidos, títulos dos universos e novas temporadas das séries que tens a meio. Verificado a cada 15 minutos.</p>
+  <div class="list" style="margin-top:16px">${d.alerts.length ? d.alerts.map(a => `
+    <div class="row" style="grid-template-columns:minmax(0,1fr) auto">
+      <div><b>${a.read ? '' : '<span class="badge" style="margin:0 6px 0 0">novo</span>'}${esc(a.title)}</b><span class="small mute">${esc(a.detail)} · ${new Date(a.ts*1000).toLocaleString('pt-PT', {day:'numeric', month:'short', hour:'2-digit', minute:'2-digit'})}</span></div>
+      <div class="rowact">${a.plex ? `<a class="btn" href="${esc(a.plex)}" target="_blank" rel="noopener">Plex ↗</a>` : ''}</div>
+    </div>`).join('') : '<p class="mute">Ainda nada. Quando algo chegar ao Plex aparece aqui, com um número no separador.</p>'}</div>`;
+  if(d.unread){ await api('alerts/read', {}); badge() }
+}
+
+// ---------------------------------------------------------------- estatísticas
+async function estatisticas(year){
+  const [s, ach] = await Promise.all([api('stats' + (year ? '?year=' + year : '')), api('achievements')]);
+  const MN = ['jan','fev','mar','abr','mai','jun','jul','ago','set','out','nov','dez'];
+  const byM = Object.fromEntries(s.months.map(m => [m.month.slice(5), m]));
+  const maxH = Math.max(1, ...s.months.map(m => m.hours));
+  const maxS = Math.max(1, ...s.top_shows.map(t => t.hours));
+  const earned = ach.reduce((a, u) => a + u.earned, 0), total = ach.reduce((a, u) => a + u.total, 0);
+  view.innerHTML = `
+  <div class="uhead" style="--c:var(--accent)"><div><h2>O teu ${esc(s.year)}</h2><div class="mute">A partir do histórico do Scrob</div></div>
+    <select id="yr" style="width:auto">${s.years.map(y => `<option ${y === s.year ? 'selected' : ''}>${y}</option>`).join('')}</select></div>
+  <div class="stats">
+    <div class="card stat"><b>${s.hours}</b><span>horas vistas</span></div>
+    <div class="card stat"><b>${s.episodes}</b><span>episódios</span></div>
+    <div class="card stat"><b>${s.movies}</b><span>filmes</span></div>
+    <div class="card stat"><b>${s.shows}</b><span>séries diferentes</span></div>
+    <div class="card stat"><b>${s.streak}</b><span>dias seguidos (recorde)</span></div>
+    <div class="card stat"><b>${s.active_days}</b><span>dias com algo visto</span></div>
+  </div>
+  <div class="grid2">
+    <div class="stack">
+      <div class="card"><h3>Séries do ano</h3><div class="bars">${s.top_shows.map(t => `<div class="barrow"><span class="name">${esc(t.title)}</span><i style="width:${Math.round(t.hours/maxS*100)}%"></i><span class="mute">${t.episodes} ep. · ${t.hours} h</span></div>`).join('') || '<span class="mute">Sem episódios este ano.</span>'}</div></div>
+      <div class="card"><h3>Horas por mês</h3><div class="months">${MN.map((m, i) => { const x = byM[String(i+1).padStart(2,'0')]; return `<div title="${m}: ${x ? x.hours : 0} h" style="height:${x ? Math.max(2, Math.round(x.hours/maxH*100)) : 0}%"></div>` }).join('')}</div><div class="mlabels">${MN.map(m => `<span>${m}</span>`).join('')}</div></div>
+    </div>
+    <div class="stack">
+      ${s.binge ? `<div class="card"><h3>Maior maratona</h3><p><b>${s.binge.episodes} episódios</b> de ${esc(s.binge.show)}<br><span class="mute">${new Date(s.binge.date + 'T12:00').toLocaleDateString('pt-PT', {day:'numeric', month:'long'})}</span></p></div>` : ''}
+      ${s.best_day ? `<div class="card"><h3>Dia mais cheio</h3><p><b>${s.best_day.count} títulos</b><br><span class="mute">${new Date(s.best_day.date + 'T12:00').toLocaleDateString('pt-PT', {weekday:'long', day:'numeric', month:'long'})}</span></p></div>` : ''}
+      ${s.movies_list.length ? `<div class="card"><h3>Últimos filmes</h3><div class="small">${s.movies_list.slice().reverse().map(esc).join('<br>')}</div></div>` : ''}
+    </div>
+  </div>
+  <div class="uhead" style="--c:var(--accent);margin-top:32px"><div><h2>Conquistas</h2><div class="mute">${earned} de ${total} desbloqueadas</div></div></div>
+  ${ach.map(u => `<section style="--c:${u.color};margin-top:18px"><h3><span class="dot" style="display:inline-block;margin-right:8px"></span>${esc(u.name)} <span class="mute small">${u.earned}/${u.total}</span></h3>
+    <div class="medals">${u.medals.map(m => `<div class="medal ${m.earned ? 'on' : ''}"><b>${m.earned ? '★ ' : ''}${esc(m.name)}</b><span class="mute">${m.done} de ${m.total}</span><div class="bar"><i style="width:${Math.round(m.done/m.total*100)}%"></i></div></div>`).join('')}</div></section>`).join('')}`;
+  $('#yr').onchange = e => { history.replaceState(null, '', '#estatisticas/' + e.target.value); estatisticas(e.target.value) };
+}
+
+badge(); setInterval(badge, 300000);
 route();
 })();

@@ -537,3 +537,135 @@ async def plan_request(u, scope):
     free = await C.free_space_gb()
     return {"items": items, "total_gb": total, "free_gb": free, "gb_per_hour": GB_PER_HOUR,
             "fits": free is None or total < free * 0.9}
+
+
+# ---------------------------------------------------------------- "já chegou" alerts
+def _alert(k, title, detail, plex):
+    recent = store.q("SELECT id FROM alerts WHERE k=? AND ts>?", (k, time.time() - 7 * 86400))
+    if not recent:
+        store.x("INSERT INTO alerts (ts, k, title, detail, plex) VALUES (?,?,?,?,?)", (time.time(), k, title, detail, plex))
+
+
+def record_request(media_type, tmdb, seasons, title):
+    k = f"{media_type}:{tmdb}:{','.join(map(str, seasons or []))}"
+    store.x("INSERT OR REPLACE INTO requests VALUES (?,?,?,?,?,?,0)",
+            (k, time.time(), media_type, tmdb, json.dumps(seasons), title))
+
+
+async def check_arrivals(states):
+    """Compare availability with the previous snapshot and log what just arrived in Plex."""
+    prev = store.setting("avail_snapshot")
+    snap = {}
+    for u in states:
+        for it in u["items"]:
+            if not it["tmdb"] or it["done"] or not it.get("released"):
+                continue
+            snap[it["id"]] = bool(it.get("available"))
+            if prev is not None and snap[it["id"]] and prev.get(it["id"]) is False:
+                nxt = it.get("next") or {}
+                det = f"{u['name']} · " + (f"T{nxt['s']} já disponível" if nxt.get("s") is not None else "Filme já disponível")
+                _alert("item:" + it["id"], it["title"], det, it.get("plex"))
+    # shows in progress outside the universes: next episode became available
+    try:
+        for n in await C.scrob_next_up():
+            st, s = n.get("show_tmdb_id"), n.get("season_number")
+            if not st or s is None:
+                continue
+            t = await C.seerr_tv(st)
+            mi = t.get("mediaInfo") or {}
+            ok = any(x.get("seasonNumber") == s and x.get("status") in (4, 5) for x in mi.get("seasons", []) or [])
+            k = f"show:{st}:{s}"
+            snap[k] = ok
+            if prev is not None and ok and prev.get(k) is False:
+                _alert(k, n.get("show_title"), f"T{s} chegou ao Plex · próximo E{n.get('episode_number')}", mi.get("plexUrl"))
+    except Exception as ex:
+        log.warning("arrivals next-up: %s", ex)
+    # anything requested from the app
+    for r in store.q("SELECT * FROM requests WHERE done=0"):
+        try:
+            d = await (C.seerr_movie(r["tmdb"]) if r["media_type"] == "movie" else C.seerr_tv(r["tmdb"]))
+        except Exception:
+            continue
+        mi = d.get("mediaInfo") or {}
+        seasons = json.loads(r["seasons"] or "null")
+        if r["media_type"] == "movie" or not seasons:
+            ok = mi.get("status") in (4, 5) if seasons else mi.get("status") == 5
+        else:
+            st = {x["seasonNumber"]: x.get("status") for x in mi.get("seasons", []) or []}
+            ok = all(st.get(n) == 5 for n in seasons)
+        if ok:
+            _alert("req:" + r["k"], r["title"] or d.get("title") or d.get("name"), "O teu pedido chegou ao Plex", mi.get("plexUrl"))
+            store.x("UPDATE requests SET done=1 WHERE k=?", (r["k"],))
+    store.set_setting("avail_snapshot", snap)
+
+
+# ---------------------------------------------------------------- stats ("Wrapped")
+def stats(hist, year=None):
+    import collections
+    evs = [h for h in hist if h.get("at")]
+    years = sorted({h["at"][:4] for h in evs}, reverse=True)
+    year = str(year or (years[0] if years else today().year))
+    ev = [h for h in evs if h["at"].startswith(year)]
+    mins = lambda h: h.get("runtime") or (DEFAULT_EP_MIN if h["t"] == "episode" else 110)
+    eps = [h for h in ev if h["t"] == "episode"]
+    movies = [h for h in ev if h["t"] == "movie"]
+    shows = collections.Counter(h["show"] for h in eps if h.get("show"))
+    show_min = collections.Counter()
+    for h in eps:
+        show_min[h.get("show")] += mins(h)
+    months = collections.Counter(h["at"][:7] for h in ev)
+    month_min = collections.Counter()
+    for h in ev:
+        month_min[h["at"][:7]] += mins(h)
+    days = collections.Counter(h["at"][:10] for h in ev)
+    binge = collections.Counter((h["at"][:10], h.get("show")) for h in eps)
+    # longest streak of consecutive days with something watched
+    ds = sorted({dt.date.fromisoformat(d) for d in days})
+    best = cur = 0
+    prev = None
+    for d in ds:
+        cur = cur + 1 if prev and (d - prev).days == 1 else 1
+        best = max(best, cur)
+        prev = d
+    bd = binge.most_common(1)
+    # import days (e.g. a TV Time import) would distort "best day": ignore days with > 40 events
+    real_days = [(d, n) for d, n in days.most_common() if n <= 40]
+    return {
+        "year": year, "years": years,
+        "hours": round(sum(mins(h) for h in ev) / 60),
+        "episodes": len(eps), "movies": len(movies), "shows": len(shows),
+        "top_shows": [{"title": t, "episodes": n, "hours": round(show_min[t] / 60, 1)} for t, n in shows.most_common(8)],
+        "movies_list": [h["title"] for h in sorted(movies, key=lambda h: h["at"])][-12:],
+        "months": [{"month": m, "count": months[m], "hours": round(month_min[m] / 60, 1)} for m in sorted(months)],
+        "best_day": {"date": real_days[0][0], "count": real_days[0][1]} if real_days else None,
+        "binge": {"date": bd[0][0][0], "show": bd[0][0][1], "episodes": bd[0][1]} if bd and bd[0][1] <= 40 else None,
+        "streak": best, "active_days": len(days),
+    }
+
+
+# ---------------------------------------------------------------- achievements
+def achievements(states):
+    out = []
+    for u in states:
+        items = [i for i in u["items"] if not i["upcoming"]]
+        def block(name, its, kind):
+            if not its:
+                return None
+            done = sum(1 for i in its if i["done"])
+            return {"name": name, "kind": kind, "done": done, "total": len(its), "earned": done == len(its)}
+        medals = []
+        started = any(i["started"] or i["done"] for i in items)
+        medals.append({"name": "Primeira paragem", "kind": "start", "done": int(started), "total": 1, "earned": started})
+        for sec in dict.fromkeys(i.get("section") for i in items if i.get("section")):
+            m = block(sec, [i for i in items if i.get("section") == sec and i["grade"] in ("e", "r")], "section")
+            if m:
+                medals.append(m)
+        m = block("Essenciais completos", [i for i in items if i["grade"] == "e"], "essential")
+        if m:
+            medals.append(m)
+        m = block("Linha completa", [i for i in items if i["grade"] in ("e", "r", "q")], "all")
+        if m:
+            medals.append(m)
+        out.append({"id": u["id"], "name": u["name"], "color": u["color"], "medals": medals,
+                    "earned": sum(1 for m in medals if m["earned"]), "total": len(medals)})
+    return out
