@@ -274,7 +274,7 @@ async function definicoes(){
     <div class="card"><h3>O que entra no sorteio</h3><div class="chips" id="scope">${[['e','Só essenciais'],['er','Essenciais, recomendados e quando quiseres'],['all','Tudo (inclui dispensáveis)']].map(([v,l]) => `<button class="chip" data-v="${v}" aria-pressed="${d.scope === v}">${l}</button>`).join('')}</div>
       <p class="small mute">Em "Só essenciais", os recomendados deixam de bloquear a ordem.</p></div>
     <div class="card"><h3>Ligações</h3><div class="kv">${Object.entries(h).map(([k, v]) => `<span>${esc(k)}</span><span class="${String(v).startsWith('erro') ? '' : 'mute'}">${esc(k === 'free_gb' ? (v == null ? '—' : v + ' GB livres') : v)}</span>`).join('')}</div></div>
-    <div class="card"><h3>Atualizar dados</h3><p class="small mute">O histórico do Scrob atualiza sozinho a cada 15 minutos.</p><button class="btn" id="ref">Atualizar agora</button></div>
+    <div class="card"><h3>Atualizar dados</h3><p class="small mute">O histórico do Scrob atualiza a cada 15 minutos e o estado no Plex (Seerr) a cada 2 horas. Este botão força tudo agora (demora 1-2 min).</p><button class="btn" id="ref">Atualizar agora</button></div>
   </div>`;
   $('#scope').onclick = async e => { const b = e.target.closest('.chip'); if(!b) return; await api('scope', {scope: b.dataset.v}); [...$('#scope').children].forEach(x => x.setAttribute('aria-pressed', x === b)); toast('Guardado') };
   $('#ref').onclick = async () => { const b = $('#ref'); b.disabled = true; b.textContent = 'A atualizar…'; await api('refresh', {}); b.textContent = 'Atualizado ✓'; toast('Dados atualizados') };

@@ -87,7 +87,7 @@ def _sh():
     return {"X-Api-Key": SEERR_KEY}
 
 
-async def seerr(path, params=None, max_age=12 * 3600):
+async def seerr(path, params=None, max_age=int(E("SEERR_CACHE_HOURS", "2")) * 3600):
     k = "seerr:" + path + ("?" + str(sorted(params.items())) if params else "")
     c = store.cache_get(k, max_age)
     if c is not None:

@@ -91,7 +91,8 @@ async def api_toggle(b: Toggle):
 
 @app.post("/api/refresh")
 async def api_refresh():
-    store.x("DELETE FROM cache WHERE k LIKE 'scrob:%' OR k='maint'")
+    store.x("DELETE FROM cache WHERE k LIKE 'scrob:%' OR k='maint' OR k LIKE 'seerr:/movie/%' "
+            "OR k LIKE 'seerr:/tv/%' OR k LIKE 'seerr:/discover/%'")
     await states(force=True)
     return {"ok": True}
 
