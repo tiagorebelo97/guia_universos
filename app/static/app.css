@@ -110,3 +110,6 @@ a.btn{color:inherit}
 .medal b{display:block;font-size:15px}
 .medal .bar{height:6px;border-radius:3px;background:var(--rule);overflow:hidden;margin-top:6px}
 .medal .bar i{display:block;height:100%;background:var(--c)}
+.drow{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.x{border:0;background:none;color:var(--mute);font-size:18px;line-height:1;cursor:pointer;padding:4px 8px;border-radius:8px;min-width:32px;min-height:32px}
+.x:hover{color:var(--ink);background:var(--rule)}

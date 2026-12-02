@@ -134,7 +134,16 @@ function showResult(c, pool){
 
 async function loadHist(){
   const h = await api('draws'); const el = $('#hist'); if(!el) return;
-  el.innerHTML = h.length ? h.slice(0, 8).map(d => `<div>${new Date(d.ts*1000).toLocaleDateString('pt-PT', {day:'numeric', month:'short'})} · ${esc(d.label)}</div>`).join('') : 'Ainda não sorteaste nada.';
+  el.innerHTML = h.length ? h.slice(0, 10).map(d => `<div class="drow"><span>${new Date(d.ts*1000).toLocaleDateString('pt-PT', {day:'numeric', month:'short'})} · ${esc(d.label)}</span><button class="x" data-del="${d.id}" aria-label="Apagar ${esc(d.label)}" title="Apagar">×</button></div>`).join('')
+    + `<button class="link" id="clrDraws" style="margin-top:8px">Apagar todos</button><div class="small mute" style="margin-top:4px">Apagar faz com que deixem de contar para evitar repetições.</div>` : 'Ainda não sorteaste nada.';
+  el.onclick = async e => {
+    const x = e.target.closest('[data-del]');
+    if(x){ await api('draws/delete', {id: +x.dataset.del}); return loadHist() }
+    if(e.target.id === 'clrDraws'){
+      if(e.target.dataset.ok){ await api('draws/delete', {}); toast('Histórico de sorteios apagado'); return loadHist() }
+      e.target.dataset.ok = 1; e.target.textContent = 'Carrega outra vez para confirmar';
+    }
+  };
 }
 
 // ---------------------------------------------------------------- continuar

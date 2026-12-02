@@ -142,7 +142,20 @@ async def api_snooze(b: Snooze):
 
 @app.get("/api/draws")
 async def api_draws():
-    return store.q("SELECT ts, label FROM draws ORDER BY ts DESC LIMIT 50")
+    return store.q("SELECT id, ts, label FROM draws ORDER BY ts DESC LIMIT 50")
+
+
+class DrawDel(BaseModel):
+    id: int | None = None  # None = apagar todos
+
+
+@app.post("/api/draws/delete")
+async def api_draws_delete(b: DrawDel):
+    if b.id is None:
+        store.x("DELETE FROM draws")
+    else:
+        store.x("DELETE FROM draws WHERE id=?", (b.id,))
+    return {"ok": True}
 
 
 @app.get("/api/continue")
