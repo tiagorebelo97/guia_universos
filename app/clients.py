@@ -4,6 +4,7 @@ import logging
 import os
 import re
 import unicodedata
+from urllib.parse import quote
 
 import httpx
 
@@ -91,9 +92,12 @@ async def seerr(path, params=None, max_age=12 * 3600):
     c = store.cache_get(k, max_age)
     if c is not None:
         return c
+    url = SEERR_URL + "/api/v1" + path
+    if params:  # Seerr rejects '+' for spaces: encode with %20 (encodeURIComponent style)
+        url += "?" + "&".join(f"{k}={quote(str(v), safe='')}" for k, v in params.items())
     async with _sem:
         try:
-            d = await _get(SEERR_URL + "/api/v1" + path, headers=_sh(), params=params)
+            d = await _get(url, headers=_sh())
         except Exception as ex:  # keep serving stale data if Seerr hiccups
             stale = store.cache_get_any(k)
             if stale is not None:
