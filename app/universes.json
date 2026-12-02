@@ -1,0 +1,3267 @@
+[
+ {
+  "id": "mcu",
+  "name": "Marvel (MCU)",
+  "color": "#e23636",
+  "subtitle": "Saga do Infinito + Saga do Multiverso",
+  "why": "Ordem de estreia: é como os filmes foram pensados para ser descobertos, e evita spoilers (por exemplo, Captain Marvel revela pormenores que só fazem sentido depois de Infinity War). As séries Disney+ entram onde estrearam; as essenciais preparam filmes seguintes.",
+  "items": [
+   {
+    "id": "mcu-iron-man",
+    "title": "Iron Man",
+    "year": 2008,
+    "kind": "F",
+    "grade": "e",
+    "type": "movie",
+    "query": "Iron Man",
+    "query_year": 2008,
+    "section": "Saga do Infinito"
+   },
+   {
+    "id": "mcu-the-incredible-hulk",
+    "title": "The Incredible Hulk",
+    "year": 2008,
+    "kind": "F",
+    "grade": "r",
+    "type": "movie",
+    "query": "The Incredible Hulk",
+    "query_year": 2008,
+    "section": "Saga do Infinito",
+    "note": "O general Ross volta em Captain America: Brave New World."
+   },
+   {
+    "id": "mcu-iron-man-2",
+    "title": "Iron Man 2",
+    "year": 2010,
+    "kind": "F",
+    "grade": "e",
+    "type": "movie",
+    "query": "Iron Man 2",
+    "query_year": 2010,
+    "section": "Saga do Infinito"
+   },
+   {
+    "id": "mcu-thor",
+    "title": "Thor",
+    "year": 2011,
+    "kind": "F",
+    "grade": "e",
+    "type": "movie",
+    "query": "Thor",
+    "query_year": 2011,
+    "section": "Saga do Infinito"
+   },
+   {
+    "id": "mcu-captain-america-the-first-avenger",
+    "title": "Captain America: The First Avenger",
+    "year": 2011,
+    "kind": "F",
+    "grade": "e",
+    "type": "movie",
+    "query": "Captain America: The First Avenger",
+    "query_year": 2011,
+    "section": "Saga do Infinito"
+   },
+   {
+    "id": "mcu-the-avengers",
+    "title": "The Avengers",
+    "year": 2012,
+    "kind": "F",
+    "grade": "e",
+    "type": "movie",
+    "query": "The Avengers",
+    "query_year": 2012,
+    "section": "Saga do Infinito"
+   },
+   {
+    "id": "mcu-iron-man-3",
+    "title": "Iron Man 3",
+    "year": 2013,
+    "kind": "F",
+    "grade": "e",
+    "type": "movie",
+    "query": "Iron Man 3",
+    "query_year": 2013,
+    "section": "Saga do Infinito"
+   },
+   {
+    "id": "mcu-thor-the-dark-world",
+    "title": "Thor: The Dark World",
+    "year": 2013,
+    "kind": "F",
+    "grade": "r",
+    "type": "movie",
+    "query": "Thor: The Dark World",
+    "query_year": 2013,
+    "section": "Saga do Infinito",
+    "note": "Apresenta uma das Joias do Infinito."
+   },
+   {
+    "id": "mcu-captain-america-the-winter-soldier",
+    "title": "Captain America: The Winter Soldier",
+    "year": 2014,
+    "kind": "F",
+    "grade": "e",
+    "type": "movie",
+    "query": "Captain America: The Winter Soldier",
+    "query_year": 2014,
+    "section": "Saga do Infinito"
+   },
+   {
+    "id": "mcu-guardians-of-the-galaxy",
+    "title": "Guardians of the Galaxy",
+    "year": 2014,
+    "kind": "F",
+    "grade": "e",
+    "type": "movie",
+    "query": "Guardians of the Galaxy",
+    "query_year": 2014,
+    "section": "Saga do Infinito"
+   },
+   {
+    "id": "mcu-avengers-age-of-ultron",
+    "title": "Avengers: Age of Ultron",
+    "year": 2015,
+    "kind": "F",
+    "grade": "e",
+    "type": "movie",
+    "query": "Avengers: Age of Ultron",
+    "query_year": 2015,
+    "section": "Saga do Infinito"
+   },
+   {
+    "id": "mcu-ant-man",
+    "title": "Ant-Man",
+    "year": 2015,
+    "kind": "F",
+    "grade": "e",
+    "type": "movie",
+    "query": "Ant-Man",
+    "query_year": 2015,
+    "section": "Saga do Infinito"
+   },
+   {
+    "id": "mcu-captain-america-civil-war",
+    "title": "Captain America: Civil War",
+    "year": 2016,
+    "kind": "F",
+    "grade": "e",
+    "type": "movie",
+    "query": "Captain America: Civil War",
+    "query_year": 2016,
+    "section": "Saga do Infinito"
+   },
+   {
+    "id": "mcu-doctor-strange",
+    "title": "Doctor Strange",
+    "year": 2016,
+    "kind": "F",
+    "grade": "e",
+    "type": "movie",
+    "query": "Doctor Strange",
+    "query_year": 2016,
+    "section": "Saga do Infinito"
+   },
+   {
+    "id": "mcu-guardians-of-the-galaxy-vol-2",
+    "title": "Guardians of the Galaxy Vol. 2",
+    "year": 2017,
+    "kind": "F",
+    "grade": "e",
+    "type": "movie",
+    "query": "Guardians of the Galaxy Vol. 2",
+    "query_year": 2017,
+    "section": "Saga do Infinito"
+   },
+   {
+    "id": "mcu-spider-man-homecoming",
+    "title": "Spider-Man: Homecoming",
+    "year": 2017,
+    "kind": "F",
+    "grade": "e",
+    "type": "movie",
+    "query": "Spider-Man: Homecoming",
+    "query_year": 2017,
+    "section": "Saga do Infinito"
+   },
+   {
+    "id": "mcu-thor-ragnarok",
+    "title": "Thor: Ragnarok",
+    "year": 2017,
+    "kind": "F",
+    "grade": "e",
+    "type": "movie",
+    "query": "Thor: Ragnarok",
+    "query_year": 2017,
+    "section": "Saga do Infinito"
+   },
+   {
+    "id": "mcu-black-panther",
+    "title": "Black Panther",
+    "year": 2018,
+    "kind": "F",
+    "grade": "e",
+    "type": "movie",
+    "query": "Black Panther",
+    "query_year": 2018,
+    "section": "Saga do Infinito"
+   },
+   {
+    "id": "mcu-avengers-infinity-war",
+    "title": "Avengers: Infinity War",
+    "year": 2018,
+    "kind": "F",
+    "grade": "e",
+    "type": "movie",
+    "query": "Avengers: Infinity War",
+    "query_year": 2018,
+    "section": "Saga do Infinito"
+   },
+   {
+    "id": "mcu-ant-man-and-the-wasp",
+    "title": "Ant-Man and the Wasp",
+    "year": 2018,
+    "kind": "F",
+    "grade": "e",
+    "type": "movie",
+    "query": "Ant-Man and the Wasp",
+    "query_year": 2018,
+    "section": "Saga do Infinito",
+    "note": "A cena pós-créditos liga diretamente a Endgame."
+   },
+   {
+    "id": "mcu-captain-marvel",
+    "title": "Captain Marvel",
+    "year": 2019,
+    "kind": "F",
+    "grade": "e",
+    "type": "movie",
+    "query": "Captain Marvel",
+    "query_year": 2019,
+    "section": "Saga do Infinito",
+    "note": "<b>Ver antes de Endgame.</b>"
+   },
+   {
+    "id": "mcu-avengers-endgame",
+    "title": "Avengers: Endgame",
+    "year": 2019,
+    "kind": "F",
+    "grade": "e",
+    "type": "movie",
+    "query": "Avengers: Endgame",
+    "query_year": 2019,
+    "section": "Saga do Infinito"
+   },
+   {
+    "id": "mcu-spider-man-far-from-home",
+    "title": "Spider-Man: Far From Home",
+    "year": 2019,
+    "kind": "F",
+    "grade": "e",
+    "type": "movie",
+    "query": "Spider-Man: Far From Home",
+    "query_year": 2019,
+    "section": "Saga do Infinito"
+   },
+   {
+    "id": "mcu-wandavision",
+    "title": "WandaVision",
+    "year": 2021,
+    "kind": "S",
+    "grade": "e",
+    "type": "tv",
+    "query": "WandaVision",
+    "query_year": 2021,
+    "section": "Saga do Multiverso",
+    "note": "Prepara Doctor Strange 2 e Agatha."
+   },
+   {
+    "id": "mcu-the-falcon-and-the-winter-soldier",
+    "title": "The Falcon and the Winter Soldier",
+    "year": 2021,
+    "kind": "S",
+    "grade": "e",
+    "type": "tv",
+    "query": "The Falcon and the Winter Soldier",
+    "query_year": 2021,
+    "section": "Saga do Multiverso",
+    "note": "Prepara Captain America: Brave New World e Thunderbolts*."
+   },
+   {
+    "id": "mcu-loki-t1",
+    "title": "Loki (T1)",
+    "year": 2021,
+    "kind": "S",
+    "grade": "e",
+    "type": "tv",
+    "query": "Loki",
+    "query_year": 2021,
+    "section": "Saga do Multiverso",
+    "note": "A série que abre o multiverso: não saltes.",
+    "seasons": [
+     1,
+     1
+    ]
+   },
+   {
+    "id": "mcu-black-widow",
+    "title": "Black Widow",
+    "year": 2021,
+    "kind": "F",
+    "grade": "r",
+    "type": "movie",
+    "query": "Black Widow",
+    "query_year": 2021,
+    "section": "Saga do Multiverso",
+    "note": "Passa-se logo depois de Civil War; prepara Thunderbolts*."
+   },
+   {
+    "id": "mcu-what-if-t1-t3",
+    "title": "What If...? (T1–T3)",
+    "year": 2021,
+    "kind": "A",
+    "grade": "q",
+    "type": "tv",
+    "query": "What If...?",
+    "query_year": 2021,
+    "section": "Saga do Multiverso",
+    "note": "Histórias alternativas; quando quiseres depois de Endgame.",
+    "seasons": [
+     1,
+     3
+    ]
+   },
+   {
+    "id": "mcu-shang-chi-and-the-legend-of-the-ten-rings",
+    "title": "Shang-Chi and the Legend of the Ten Rings",
+    "year": 2021,
+    "kind": "F",
+    "grade": "e",
+    "type": "movie",
+    "query": "Shang-Chi and the Legend of the Ten Rings",
+    "query_year": 2021,
+    "section": "Saga do Multiverso"
+   },
+   {
+    "id": "mcu-eternals",
+    "title": "Eternals",
+    "year": 2021,
+    "kind": "F",
+    "grade": "r",
+    "type": "movie",
+    "query": "Eternals",
+    "query_year": 2021,
+    "section": "Saga do Multiverso"
+   },
+   {
+    "id": "mcu-hawkeye",
+    "title": "Hawkeye",
+    "year": 2021,
+    "kind": "S",
+    "grade": "r",
+    "type": "tv",
+    "query": "Hawkeye",
+    "query_year": 2021,
+    "section": "Saga do Multiverso",
+    "note": "Apresenta a Echo e traz o Kingpin."
+   },
+   {
+    "id": "mcu-spider-man-no-way-home",
+    "title": "Spider-Man: No Way Home",
+    "year": 2021,
+    "kind": "F",
+    "grade": "e",
+    "type": "movie",
+    "query": "Spider-Man: No Way Home",
+    "query_year": 2021,
+    "section": "Saga do Multiverso",
+    "note": "Ganha muito se já tiveres visto os Spider-Man de Tobey Maguire e Andrew Garfield."
+   },
+   {
+    "id": "mcu-moon-knight",
+    "title": "Moon Knight",
+    "year": 2022,
+    "kind": "S",
+    "grade": "q",
+    "type": "tv",
+    "query": "Moon Knight",
+    "query_year": 2022,
+    "section": "Saga do Multiverso"
+   },
+   {
+    "id": "mcu-doctor-strange-in-the-multiverse-of-madness",
+    "title": "Doctor Strange in the Multiverse of Madness",
+    "year": 2022,
+    "kind": "F",
+    "grade": "e",
+    "type": "movie",
+    "query": "Doctor Strange in the Multiverse of Madness",
+    "query_year": 2022,
+    "section": "Saga do Multiverso",
+    "note": "<b>Ver depois de WandaVision.</b>"
+   },
+   {
+    "id": "mcu-ms-marvel",
+    "title": "Ms. Marvel",
+    "year": 2022,
+    "kind": "S",
+    "grade": "r",
+    "type": "tv",
+    "query": "Ms. Marvel",
+    "query_year": 2022,
+    "section": "Saga do Multiverso",
+    "note": "<b>Ver antes de The Marvels.</b>"
+   },
+   {
+    "id": "mcu-thor-love-and-thunder",
+    "title": "Thor: Love and Thunder",
+    "year": 2022,
+    "kind": "F",
+    "grade": "r",
+    "type": "movie",
+    "query": "Thor: Love and Thunder",
+    "query_year": 2022,
+    "section": "Saga do Multiverso"
+   },
+   {
+    "id": "mcu-she-hulk-attorney-at-law",
+    "title": "She-Hulk: Attorney at Law",
+    "year": 2022,
+    "kind": "S",
+    "grade": "q",
+    "type": "tv",
+    "query": "She-Hulk: Attorney at Law",
+    "query_year": 2022,
+    "section": "Saga do Multiverso"
+   },
+   {
+    "id": "mcu-werewolf-by-night",
+    "title": "Werewolf by Night",
+    "year": 2022,
+    "kind": "E",
+    "grade": "q",
+    "type": "movie",
+    "query": "Werewolf by Night",
+    "query_year": 2022,
+    "section": "Saga do Multiverso"
+   },
+   {
+    "id": "mcu-black-panther-wakanda-forever",
+    "title": "Black Panther: Wakanda Forever",
+    "year": 2022,
+    "kind": "F",
+    "grade": "e",
+    "type": "movie",
+    "query": "Black Panther: Wakanda Forever",
+    "query_year": 2022,
+    "section": "Saga do Multiverso"
+   },
+   {
+    "id": "mcu-the-guardians-of-the-galaxy-holiday-special",
+    "title": "The Guardians of the Galaxy Holiday Special",
+    "year": 2022,
+    "kind": "E",
+    "grade": "q",
+    "type": "movie",
+    "query": "The Guardians of the Galaxy Holiday Special",
+    "query_year": 2022,
+    "section": "Saga do Multiverso",
+    "note": "Antes de Guardians Vol. 3."
+   },
+   {
+    "id": "mcu-ant-man-and-the-wasp-quantumania",
+    "title": "Ant-Man and the Wasp: Quantumania",
+    "year": 2023,
+    "kind": "F",
+    "grade": "e",
+    "type": "movie",
+    "query": "Ant-Man and the Wasp: Quantumania",
+    "query_year": 2023,
+    "section": "Saga do Multiverso"
+   },
+   {
+    "id": "mcu-guardians-of-the-galaxy-vol-3",
+    "title": "Guardians of the Galaxy Vol. 3",
+    "year": 2023,
+    "kind": "F",
+    "grade": "e",
+    "type": "movie",
+    "query": "Guardians of the Galaxy Vol. 3",
+    "query_year": 2023,
+    "section": "Saga do Multiverso"
+   },
+   {
+    "id": "mcu-secret-invasion",
+    "title": "Secret Invasion",
+    "year": 2023,
+    "kind": "S",
+    "grade": "r",
+    "type": "tv",
+    "query": "Secret Invasion",
+    "query_year": 2023,
+    "section": "Saga do Multiverso"
+   },
+   {
+    "id": "mcu-loki-t2",
+    "title": "Loki (T2)",
+    "year": 2023,
+    "kind": "S",
+    "grade": "e",
+    "type": "tv",
+    "query": "Loki",
+    "query_year": 2021,
+    "section": "Saga do Multiverso",
+    "seasons": [
+     2,
+     2
+    ]
+   },
+   {
+    "id": "mcu-the-marvels",
+    "title": "The Marvels",
+    "year": 2023,
+    "kind": "F",
+    "grade": "r",
+    "type": "movie",
+    "query": "The Marvels",
+    "query_year": 2023,
+    "section": "Saga do Multiverso"
+   },
+   {
+    "id": "mcu-echo",
+    "title": "Echo",
+    "year": 2024,
+    "kind": "S",
+    "grade": "q",
+    "type": "tv",
+    "query": "Echo",
+    "query_year": 2024,
+    "section": "Saga do Multiverso",
+    "note": "Depois de Hawkeye.",
+    "after": "mcu-hawkeye"
+   },
+   {
+    "id": "mcu-deadpool-wolverine",
+    "title": "Deadpool & Wolverine",
+    "year": 2024,
+    "kind": "F",
+    "grade": "e",
+    "type": "movie",
+    "query": "Deadpool & Wolverine",
+    "query_year": 2024,
+    "section": "Saga do Multiverso",
+    "note": "Melhor ainda com Deadpool, Deadpool 2 e Logan antes (ver a linha X-Men)."
+   },
+   {
+    "id": "mcu-agatha-all-along",
+    "title": "Agatha All Along",
+    "year": 2024,
+    "kind": "S",
+    "grade": "r",
+    "type": "tv",
+    "query": "Agatha All Along",
+    "query_year": 2024,
+    "section": "Saga do Multiverso",
+    "note": "Depois de WandaVision."
+   },
+   {
+    "id": "mcu-daredevil-netflix-t1-t3",
+    "title": "Daredevil (Netflix, T1–T3)",
+    "year": 2015,
+    "kind": "S",
+    "grade": "r",
+    "type": "tv",
+    "query": "Daredevil",
+    "query_year": 2015,
+    "section": "Saga do Multiverso",
+    "note": "Da era Netflix, mas é a base de Daredevil: Born Again. Vê antes dela.",
+    "seasons": [
+     1,
+     3
+    ]
+   },
+   {
+    "id": "mcu-captain-america-brave-new-world",
+    "title": "Captain America: Brave New World",
+    "year": 2025,
+    "kind": "F",
+    "grade": "e",
+    "type": "movie",
+    "query": "Captain America: Brave New World",
+    "query_year": 2025,
+    "section": "Saga do Multiverso"
+   },
+   {
+    "id": "mcu-daredevil-born-again-t1",
+    "title": "Daredevil: Born Again (T1)",
+    "year": 2025,
+    "kind": "S",
+    "grade": "r",
+    "type": "tv",
+    "query": "Daredevil: Born Again",
+    "query_year": 2025,
+    "section": "Saga do Multiverso",
+    "seasons": [
+     1,
+     1
+    ]
+   },
+   {
+    "id": "mcu-thunderbolts",
+    "title": "Thunderbolts*",
+    "year": 2025,
+    "kind": "F",
+    "grade": "e",
+    "type": "movie",
+    "query": "Thunderbolts*",
+    "query_year": 2025,
+    "section": "Saga do Multiverso"
+   },
+   {
+    "id": "mcu-ironheart",
+    "title": "Ironheart",
+    "year": 2025,
+    "kind": "S",
+    "grade": "r",
+    "type": "tv",
+    "query": "Ironheart",
+    "query_year": 2025,
+    "section": "Saga do Multiverso"
+   },
+   {
+    "id": "mcu-the-fantastic-four-first-steps",
+    "title": "The Fantastic Four: First Steps",
+    "year": 2025,
+    "kind": "F",
+    "grade": "e",
+    "type": "movie",
+    "query": "The Fantastic Four: First Steps",
+    "query_year": 2025,
+    "section": "Saga do Multiverso",
+    "note": "Passa-se noutro universo, mas é essencial para Doomsday."
+   },
+   {
+    "id": "mcu-marvel-zombies",
+    "title": "Marvel Zombies",
+    "year": 2025,
+    "kind": "A",
+    "grade": "x",
+    "type": "tv",
+    "query": "Marvel Zombies",
+    "query_year": 2025,
+    "section": "Saga do Multiverso"
+   },
+   {
+    "id": "mcu-eyes-of-wakanda",
+    "title": "Eyes of Wakanda",
+    "year": 2025,
+    "kind": "A",
+    "grade": "q",
+    "type": "tv",
+    "query": "Eyes of Wakanda",
+    "query_year": 2025,
+    "section": "Saga do Multiverso"
+   },
+   {
+    "id": "mcu-wonder-man",
+    "title": "Wonder Man",
+    "year": 2026,
+    "kind": "S",
+    "grade": "q",
+    "type": "tv",
+    "query": "Wonder Man",
+    "query_year": 2026,
+    "section": "Saga do Multiverso"
+   },
+   {
+    "id": "mcu-daredevil-born-again-t2",
+    "title": "Daredevil: Born Again (T2)",
+    "year": 2026,
+    "kind": "S",
+    "grade": "r",
+    "type": "tv",
+    "query": "Daredevil: Born Again",
+    "query_year": 2025,
+    "section": "Saga do Multiverso",
+    "seasons": [
+     2,
+     2
+    ]
+   },
+   {
+    "id": "mcu-spider-man-brand-new-day",
+    "title": "Spider-Man: Brand New Day",
+    "year": 2026,
+    "kind": "F",
+    "grade": "e",
+    "type": "movie",
+    "query": "Spider-Man: Brand New Day",
+    "query_year": 2026,
+    "section": "Saga do Multiverso"
+   },
+   {
+    "id": "mcu-avengers-doomsday",
+    "title": "Avengers: Doomsday",
+    "year": "18 dez 2026",
+    "kind": "F",
+    "grade": "e",
+    "type": "movie",
+    "query": "Avengers: Doomsday",
+    "query_year": 2026,
+    "section": "Saga do Multiverso",
+    "note": "Antes: Thunderbolts*, Fantastic Four: First Steps, Deadpool & Wolverine e Loki.",
+    "upcoming": true
+   },
+   {
+    "id": "mcu-avengers-secret-wars",
+    "title": "Avengers: Secret Wars",
+    "year": "17 dez 2027",
+    "kind": "F",
+    "grade": "e",
+    "type": "movie",
+    "query": "Avengers: Secret Wars",
+    "query_year": 2027,
+    "section": "Saga do Multiverso",
+    "upcoming": true
+   }
+  ]
+ },
+ {
+  "id": "starwars",
+  "name": "Star Wars",
+  "color": "#f2c200",
+  "subtitle": "Saga Skywalker + Disney+",
+  "why": "Começa pela trilogia original: protege a maior revelação do cinema. Depois vêm as prequelas e a era do Império. A trilogia final vem antes da \"Mandoverse\", que é onde a saga continua em 2026–27.",
+  "items": [
+   {
+    "id": "starwars-star-wars-a-new-hope-iv",
+    "title": "Star Wars: A New Hope (IV)",
+    "year": 1977,
+    "kind": "F",
+    "grade": "e",
+    "type": "movie",
+    "query": "Star Wars",
+    "query_year": 1977,
+    "section": "Trilogia original"
+   },
+   {
+    "id": "starwars-the-empire-strikes-back-v",
+    "title": "The Empire Strikes Back (V)",
+    "year": 1980,
+    "kind": "F",
+    "grade": "e",
+    "type": "movie",
+    "query": "The Empire Strikes Back",
+    "query_year": 1980,
+    "section": "Trilogia original"
+   },
+   {
+    "id": "starwars-return-of-the-jedi-vi",
+    "title": "Return of the Jedi (VI)",
+    "year": 1983,
+    "kind": "F",
+    "grade": "e",
+    "type": "movie",
+    "query": "Return of the Jedi",
+    "query_year": 1983,
+    "section": "Trilogia original"
+   },
+   {
+    "id": "starwars-the-phantom-menace-i",
+    "title": "The Phantom Menace (I)",
+    "year": 1999,
+    "kind": "F",
+    "grade": "e",
+    "type": "movie",
+    "query": "The Phantom Menace",
+    "query_year": 1999,
+    "section": "Prequelas"
+   },
+   {
+    "id": "starwars-attack-of-the-clones-ii",
+    "title": "Attack of the Clones (II)",
+    "year": 2002,
+    "kind": "F",
+    "grade": "e",
+    "type": "movie",
+    "query": "Attack of the Clones",
+    "query_year": 2002,
+    "section": "Prequelas"
+   },
+   {
+    "id": "starwars-the-clone-wars-t1-t7",
+    "title": "The Clone Wars (T1–T7)",
+    "year": 2008,
+    "kind": "A",
+    "grade": "r",
+    "type": "tv",
+    "query": "Star Wars: The Clone Wars",
+    "query_year": 2008,
+    "section": "Prequelas",
+    "note": "A melhor série de Star Wars para muitos fãs. Vê entre o II e o III, ou depois do III. A temporada 7 coincide com Revenge of the Sith.",
+    "seasons": [
+     1,
+     7
+    ]
+   },
+   {
+    "id": "starwars-revenge-of-the-sith-iii",
+    "title": "Revenge of the Sith (III)",
+    "year": 2005,
+    "kind": "F",
+    "grade": "e",
+    "type": "movie",
+    "query": "Revenge of the Sith",
+    "query_year": 2005,
+    "section": "Prequelas"
+   },
+   {
+    "id": "starwars-tales-of-the-jedi",
+    "title": "Tales of the Jedi",
+    "year": 2022,
+    "kind": "A",
+    "grade": "q",
+    "type": "tv",
+    "query": "Star Wars: Tales of the Jedi",
+    "query_year": 2022,
+    "section": "Era do Império",
+    "note": "Depois de The Clone Wars."
+   },
+   {
+    "id": "starwars-the-bad-batch-t1-t3",
+    "title": "The Bad Batch (T1–T3)",
+    "year": 2021,
+    "kind": "A",
+    "grade": "r",
+    "type": "tv",
+    "query": "Star Wars: The Bad Batch",
+    "query_year": 2021,
+    "section": "Era do Império",
+    "note": "Continua The Clone Wars.",
+    "seasons": [
+     1,
+     3
+    ]
+   },
+   {
+    "id": "starwars-maul-shadow-lord",
+    "title": "Maul: Shadow Lord",
+    "year": 2026,
+    "kind": "A",
+    "grade": "r",
+    "type": "tv",
+    "query": "Maul",
+    "query_year": 2026,
+    "section": "Era do Império",
+    "note": "Depois de The Clone Wars. Estreou a 6 de abril de 2026."
+   },
+   {
+    "id": "starwars-solo-a-star-wars-story",
+    "title": "Solo: A Star Wars Story",
+    "year": 2018,
+    "kind": "F",
+    "grade": "q",
+    "type": "movie",
+    "query": "Solo: A Star Wars Story",
+    "query_year": 2018,
+    "section": "Era do Império"
+   },
+   {
+    "id": "starwars-obi-wan-kenobi",
+    "title": "Obi-Wan Kenobi",
+    "year": 2022,
+    "kind": "S",
+    "grade": "r",
+    "type": "tv",
+    "query": "Obi-Wan Kenobi",
+    "query_year": 2022,
+    "section": "Era do Império",
+    "note": "Entre o III e o IV."
+   },
+   {
+    "id": "starwars-andor-t1-t2",
+    "title": "Andor (T1–T2)",
+    "year": 2022,
+    "kind": "S",
+    "grade": "e",
+    "type": "tv",
+    "query": "Andor",
+    "query_year": 2022,
+    "section": "Era do Império",
+    "note": "Fecha diretamente em Rogue One: vê antes dele.",
+    "seasons": [
+     1,
+     2
+    ]
+   },
+   {
+    "id": "starwars-rogue-one",
+    "title": "Rogue One",
+    "year": 2016,
+    "kind": "F",
+    "grade": "e",
+    "type": "movie",
+    "query": "Rogue One",
+    "query_year": 2016,
+    "section": "Era do Império",
+    "note": "Acaba minutos antes de A New Hope."
+   },
+   {
+    "id": "starwars-star-wars-rebels-t1-t4",
+    "title": "Star Wars Rebels (T1–T4)",
+    "year": 2014,
+    "kind": "A",
+    "grade": "r",
+    "type": "tv",
+    "query": "Star Wars Rebels",
+    "query_year": 2014,
+    "section": "Era do Império",
+    "note": "<b>Obrigatória antes de Ahsoka.</b>",
+    "seasons": [
+     1,
+     4
+    ]
+   },
+   {
+    "id": "starwars-the-force-awakens-vii",
+    "title": "The Force Awakens (VII)",
+    "year": 2015,
+    "kind": "F",
+    "grade": "e",
+    "type": "movie",
+    "query": "The Force Awakens",
+    "query_year": 2015,
+    "section": "Trilogia final"
+   },
+   {
+    "id": "starwars-the-last-jedi-viii",
+    "title": "The Last Jedi (VIII)",
+    "year": 2017,
+    "kind": "F",
+    "grade": "e",
+    "type": "movie",
+    "query": "The Last Jedi",
+    "query_year": 2017,
+    "section": "Trilogia final"
+   },
+   {
+    "id": "starwars-the-rise-of-skywalker-ix",
+    "title": "The Rise of Skywalker (IX)",
+    "year": 2019,
+    "kind": "F",
+    "grade": "e",
+    "type": "movie",
+    "query": "The Rise of Skywalker",
+    "query_year": 2019,
+    "section": "Trilogia final"
+   },
+   {
+    "id": "starwars-the-mandalorian-t1-t2",
+    "title": "The Mandalorian (T1–T2)",
+    "year": 2019,
+    "kind": "S",
+    "grade": "e",
+    "type": "tv",
+    "query": "The Mandalorian",
+    "query_year": 2019,
+    "section": "Mandoverse (depois de Return of the Jedi)",
+    "seasons": [
+     1,
+     2
+    ]
+   },
+   {
+    "id": "starwars-the-book-of-boba-fett",
+    "title": "The Book of Boba Fett",
+    "year": 2021,
+    "kind": "S",
+    "grade": "e",
+    "type": "tv",
+    "query": "The Book of Boba Fett",
+    "query_year": 2021,
+    "section": "Mandoverse (depois de Return of the Jedi)",
+    "note": "<b>Entre a T2 e a T3 de The Mandalorian:</b> os episódios 5–7 continuam a história do Mando."
+   },
+   {
+    "id": "starwars-the-mandalorian-t3",
+    "title": "The Mandalorian (T3)",
+    "year": 2023,
+    "kind": "S",
+    "grade": "e",
+    "type": "tv",
+    "query": "The Mandalorian",
+    "query_year": 2019,
+    "section": "Mandoverse (depois de Return of the Jedi)",
+    "seasons": [
+     3,
+     3
+    ]
+   },
+   {
+    "id": "starwars-ahsoka-t1",
+    "title": "Ahsoka (T1)",
+    "year": 2023,
+    "kind": "S",
+    "grade": "e",
+    "type": "tv",
+    "query": "Ahsoka",
+    "query_year": 2023,
+    "section": "Mandoverse (depois de Return of the Jedi)",
+    "note": "Depois de Rebels.",
+    "seasons": [
+     1,
+     1
+    ]
+   },
+   {
+    "id": "starwars-skeleton-crew",
+    "title": "Skeleton Crew",
+    "year": 2024,
+    "kind": "S",
+    "grade": "q",
+    "type": "tv",
+    "query": "Skeleton Crew",
+    "query_year": 2024,
+    "section": "Mandoverse (depois de Return of the Jedi)"
+   },
+   {
+    "id": "starwars-the-mandalorian-and-grogu",
+    "title": "The Mandalorian and Grogu",
+    "year": 2026,
+    "kind": "F",
+    "grade": "e",
+    "type": "movie",
+    "query": "The Mandalorian and Grogu",
+    "query_year": 2026,
+    "section": "Mandoverse (depois de Return of the Jedi)",
+    "note": "Estreou a 22 de maio de 2026."
+   },
+   {
+    "id": "starwars-ahsoka-t2",
+    "title": "Ahsoka (T2)",
+    "year": "20 jan 2027",
+    "kind": "S",
+    "grade": "e",
+    "type": "tv",
+    "query": "Ahsoka",
+    "query_year": 2023,
+    "section": "Mandoverse (depois de Return of the Jedi)",
+    "upcoming": true,
+    "seasons": [
+     2,
+     2
+    ]
+   },
+   {
+    "id": "starwars-the-acolyte",
+    "title": "The Acolyte",
+    "year": 2024,
+    "kind": "S",
+    "grade": "q",
+    "type": "tv",
+    "query": "The Acolyte",
+    "query_year": 2024,
+    "section": "Fora da linha principal",
+    "note": "Cem anos antes das prequelas."
+   },
+   {
+    "id": "starwars-star-wars-visions",
+    "title": "Star Wars: Visions",
+    "year": 2021,
+    "kind": "A",
+    "grade": "q",
+    "type": "tv",
+    "query": "Star Wars: Visions",
+    "query_year": 2021,
+    "section": "Fora da linha principal",
+    "note": "Antologia de anime; não é cânone."
+   },
+   {
+    "id": "starwars-star-wars-resistance",
+    "title": "Star Wars Resistance",
+    "year": 2018,
+    "kind": "A",
+    "grade": "x",
+    "type": "tv",
+    "query": "Star Wars Resistance",
+    "query_year": 2018,
+    "section": "Fora da linha principal"
+   }
+  ]
+ },
+ {
+  "id": "dcu",
+  "name": "DC (DCU de Gunn)",
+  "color": "#2f6bff",
+  "subtitle": "Capítulo 1: Gods and Monsters",
+  "why": "O novo universo DC começou do zero em 2024. A ordem de estreia é também a ordem da história. The Suicide Squad e Peacemaker T1 são da era antiga, mas contam para a T2. A saga The Batman de Matt Reeves é um universo à parte.",
+  "items": [
+   {
+    "id": "dcu-the-suicide-squad",
+    "title": "The Suicide Squad",
+    "year": 2021,
+    "kind": "F",
+    "grade": "r",
+    "type": "movie",
+    "query": "The Suicide Squad",
+    "query_year": 2021,
+    "section": "Antes de começar (era antiga, parcialmente canónica)",
+    "note": "Apresenta o Peacemaker."
+   },
+   {
+    "id": "dcu-peacemaker-t1",
+    "title": "Peacemaker (T1)",
+    "year": 2022,
+    "kind": "S",
+    "grade": "r",
+    "type": "tv",
+    "query": "Peacemaker",
+    "query_year": 2022,
+    "section": "Antes de começar (era antiga, parcialmente canónica)",
+    "note": "Vê antes da T2.",
+    "seasons": [
+     1,
+     1
+    ]
+   },
+   {
+    "id": "dcu-creature-commandos",
+    "title": "Creature Commandos",
+    "year": 2024,
+    "kind": "A",
+    "grade": "r",
+    "type": "tv",
+    "query": "Creature Commandos",
+    "query_year": 2024,
+    "section": "DCU",
+    "note": "Primeira obra oficial do DCU."
+   },
+   {
+    "id": "dcu-superman",
+    "title": "Superman",
+    "year": 2025,
+    "kind": "F",
+    "grade": "e",
+    "type": "movie",
+    "query": "Superman",
+    "query_year": 2025,
+    "section": "DCU"
+   },
+   {
+    "id": "dcu-peacemaker-t2",
+    "title": "Peacemaker (T2)",
+    "year": 2025,
+    "kind": "S",
+    "grade": "e",
+    "type": "tv",
+    "query": "Peacemaker",
+    "query_year": 2022,
+    "section": "DCU",
+    "note": "Liga-se a Superman e prepara o futuro do DCU.",
+    "seasons": [
+     2,
+     2
+    ]
+   },
+   {
+    "id": "dcu-supergirl",
+    "title": "Supergirl",
+    "year": 2026,
+    "kind": "F",
+    "grade": "e",
+    "type": "movie",
+    "query": "Supergirl",
+    "query_year": 2026,
+    "section": "DCU",
+    "note": "Estreou a 26 de junho de 2026."
+   },
+   {
+    "id": "dcu-lanterns",
+    "title": "Lanterns",
+    "year": 2026,
+    "kind": "S",
+    "grade": "e",
+    "type": "tv",
+    "query": "Lanterns",
+    "query_year": 2026,
+    "section": "DCU",
+    "note": "8 episódios, de 16 de agosto a 4 de outubro de 2026."
+   },
+   {
+    "id": "dcu-clayface",
+    "title": "Clayface",
+    "year": 2026,
+    "kind": "F",
+    "grade": "q",
+    "type": "movie",
+    "query": "Clayface",
+    "query_year": 2026,
+    "section": "DCU",
+    "note": "Terror, à parte do resto. Estreou a 11 de setembro de 2026."
+   },
+   {
+    "id": "dcu-man-of-tomorrow",
+    "title": "Man of Tomorrow",
+    "year": "2027",
+    "kind": "F",
+    "grade": "e",
+    "type": "movie",
+    "query": "Man of Tomorrow",
+    "query_year": 2027,
+    "section": "DCU",
+    "upcoming": true
+   },
+   {
+    "id": "dcu-the-batman",
+    "title": "The Batman",
+    "year": 2022,
+    "kind": "F",
+    "grade": "e",
+    "type": "movie",
+    "query": "The Batman",
+    "query_year": 2022,
+    "section": "À parte: a saga The Batman (Matt Reeves)"
+   },
+   {
+    "id": "dcu-the-penguin",
+    "title": "The Penguin",
+    "year": 2024,
+    "kind": "S",
+    "grade": "e",
+    "type": "tv",
+    "query": "The Penguin",
+    "query_year": 2024,
+    "section": "À parte: a saga The Batman (Matt Reeves)",
+    "note": "Entre The Batman e a Parte II."
+   },
+   {
+    "id": "dcu-the-batman-part-ii",
+    "title": "The Batman Part II",
+    "year": "2027",
+    "kind": "F",
+    "grade": "e",
+    "type": "movie",
+    "query": "The Batman Part II",
+    "query_year": 2027,
+    "section": "À parte: a saga The Batman (Matt Reeves)",
+    "upcoming": true
+   }
+  ]
+ },
+ {
+  "id": "lotr",
+  "name": "Terra Média",
+  "color": "#c9a227",
+  "subtitle": "O Senhor dos Anéis + Hobbit",
+  "why": "Vê O Senhor dos Anéis primeiro, em versão estendida se tiveres tempo. O Hobbit é uma prequela mais leve, que funciona melhor depois. Rings of Power passa-se milhares de anos antes e tem continuidade própria.",
+  "items": [
+   {
+    "id": "lotr-the-fellowship-of-the-ring",
+    "title": "The Fellowship of the Ring",
+    "year": 2001,
+    "kind": "F",
+    "grade": "e",
+    "type": "movie",
+    "query": "The Fellowship of the Ring",
+    "query_year": 2001,
+    "section": null,
+    "note": "Prefere a versão estendida."
+   },
+   {
+    "id": "lotr-the-two-towers",
+    "title": "The Two Towers",
+    "year": 2002,
+    "kind": "F",
+    "grade": "e",
+    "type": "movie",
+    "query": "The Two Towers",
+    "query_year": 2002,
+    "section": null
+   },
+   {
+    "id": "lotr-the-return-of-the-king",
+    "title": "The Return of the King",
+    "year": 2003,
+    "kind": "F",
+    "grade": "e",
+    "type": "movie",
+    "query": "The Return of the King",
+    "query_year": 2003,
+    "section": null
+   },
+   {
+    "id": "lotr-the-hobbit-an-unexpected-journey",
+    "title": "The Hobbit: An Unexpected Journey",
+    "year": 2012,
+    "kind": "F",
+    "grade": "r",
+    "type": "movie",
+    "query": "The Hobbit: An Unexpected Journey",
+    "query_year": 2012,
+    "section": null
+   },
+   {
+    "id": "lotr-the-hobbit-the-desolation-of-smaug",
+    "title": "The Hobbit: The Desolation of Smaug",
+    "year": 2013,
+    "kind": "F",
+    "grade": "r",
+    "type": "movie",
+    "query": "The Hobbit: The Desolation of Smaug",
+    "query_year": 2013,
+    "section": null
+   },
+   {
+    "id": "lotr-the-hobbit-the-battle-of-the-five-armies",
+    "title": "The Hobbit: The Battle of the Five Armies",
+    "year": 2014,
+    "kind": "F",
+    "grade": "r",
+    "type": "movie",
+    "query": "The Hobbit: The Battle of the Five Armies",
+    "query_year": 2014,
+    "section": null
+   },
+   {
+    "id": "lotr-the-war-of-the-rohirrim",
+    "title": "The War of the Rohirrim",
+    "year": 2024,
+    "kind": "A",
+    "grade": "q",
+    "type": "movie",
+    "query": "The War of the Rohirrim",
+    "query_year": 2024,
+    "section": null,
+    "note": "200 anos antes do Senhor dos Anéis."
+   },
+   {
+    "id": "lotr-the-rings-of-power-t1-t3",
+    "title": "The Rings of Power (T1–T3)",
+    "year": 2022,
+    "kind": "S",
+    "grade": "q",
+    "type": "tv",
+    "query": "The Rings of Power",
+    "query_year": 2022,
+    "section": null,
+    "note": "Segunda Era. A T3 estreou a 11 de novembro de 2026.",
+    "seasons": [
+     1,
+     3
+    ]
+   },
+   {
+    "id": "lotr-the-hunt-for-gollum",
+    "title": "The Hunt for Gollum",
+    "year": "2027",
+    "kind": "F",
+    "grade": "r",
+    "type": "movie",
+    "query": "The Hunt for Gollum",
+    "query_year": 2027,
+    "section": null,
+    "note": "Entre O Hobbit e O Senhor dos Anéis; vê depois dos dois.",
+    "upcoming": true
+   }
+  ]
+ },
+ {
+  "id": "hp",
+  "name": "Mundo Mágico",
+  "color": "#8c5bd6",
+  "subtitle": "Harry Potter + Monstros Fantásticos",
+  "why": "Os oito filmes de Harry Potter primeiro. Monstros Fantásticos é uma prequela que estraga menos e diz mais a quem já conhece o mundo. A série da HBO é uma nova adaptação, livro a livro, e não uma continuação.",
+  "items": [
+   {
+    "id": "hp-harry-potter-and-the-philosopher-s-stone",
+    "title": "Harry Potter and the Philosopher's Stone",
+    "year": 2001,
+    "kind": "F",
+    "grade": "e",
+    "type": "movie",
+    "query": "Harry Potter and the Philosopher's Stone",
+    "query_year": 2001,
+    "section": null
+   },
+   {
+    "id": "hp-harry-potter-and-the-chamber-of-secrets",
+    "title": "Harry Potter and the Chamber of Secrets",
+    "year": 2002,
+    "kind": "F",
+    "grade": "e",
+    "type": "movie",
+    "query": "Harry Potter and the Chamber of Secrets",
+    "query_year": 2002,
+    "section": null
+   },
+   {
+    "id": "hp-harry-potter-and-the-prisoner-of-azkaban",
+    "title": "Harry Potter and the Prisoner of Azkaban",
+    "year": 2004,
+    "kind": "F",
+    "grade": "e",
+    "type": "movie",
+    "query": "Harry Potter and the Prisoner of Azkaban",
+    "query_year": 2004,
+    "section": null
+   },
+   {
+    "id": "hp-harry-potter-and-the-goblet-of-fire",
+    "title": "Harry Potter and the Goblet of Fire",
+    "year": 2005,
+    "kind": "F",
+    "grade": "e",
+    "type": "movie",
+    "query": "Harry Potter and the Goblet of Fire",
+    "query_year": 2005,
+    "section": null
+   },
+   {
+    "id": "hp-harry-potter-and-the-order-of-the-phoenix",
+    "title": "Harry Potter and the Order of the Phoenix",
+    "year": 2007,
+    "kind": "F",
+    "grade": "e",
+    "type": "movie",
+    "query": "Harry Potter and the Order of the Phoenix",
+    "query_year": 2007,
+    "section": null
+   },
+   {
+    "id": "hp-harry-potter-and-the-half-blood-prince",
+    "title": "Harry Potter and the Half-Blood Prince",
+    "year": 2009,
+    "kind": "F",
+    "grade": "e",
+    "type": "movie",
+    "query": "Harry Potter and the Half-Blood Prince",
+    "query_year": 2009,
+    "section": null
+   },
+   {
+    "id": "hp-harry-potter-and-the-deathly-hallows-part-1",
+    "title": "Harry Potter and the Deathly Hallows: Part 1",
+    "year": 2010,
+    "kind": "F",
+    "grade": "e",
+    "type": "movie",
+    "query": "Harry Potter and the Deathly Hallows: Part 1",
+    "query_year": 2010,
+    "section": null
+   },
+   {
+    "id": "hp-harry-potter-and-the-deathly-hallows-part-2",
+    "title": "Harry Potter and the Deathly Hallows: Part 2",
+    "year": 2011,
+    "kind": "F",
+    "grade": "e",
+    "type": "movie",
+    "query": "Harry Potter and the Deathly Hallows: Part 2",
+    "query_year": 2011,
+    "section": null
+   },
+   {
+    "id": "hp-fantastic-beasts-and-where-to-find-them",
+    "title": "Fantastic Beasts and Where to Find Them",
+    "year": 2016,
+    "kind": "F",
+    "grade": "r",
+    "type": "movie",
+    "query": "Fantastic Beasts and Where to Find Them",
+    "query_year": 2016,
+    "section": null
+   },
+   {
+    "id": "hp-fantastic-beasts-the-crimes-of-grindelwald",
+    "title": "Fantastic Beasts: The Crimes of Grindelwald",
+    "year": 2018,
+    "kind": "F",
+    "grade": "r",
+    "type": "movie",
+    "query": "Fantastic Beasts: The Crimes of Grindelwald",
+    "query_year": 2018,
+    "section": null
+   },
+   {
+    "id": "hp-fantastic-beasts-the-secrets-of-dumbledore",
+    "title": "Fantastic Beasts: The Secrets of Dumbledore",
+    "year": 2022,
+    "kind": "F",
+    "grade": "r",
+    "type": "movie",
+    "query": "Fantastic Beasts: The Secrets of Dumbledore",
+    "query_year": 2022,
+    "section": null
+   },
+   {
+    "id": "hp-harry-potter-20th-anniversary-return-to-hogwarts",
+    "title": "Harry Potter 20th Anniversary: Return to Hogwarts",
+    "year": 2022,
+    "kind": "D",
+    "grade": "q",
+    "type": "movie",
+    "query": "Harry Potter 20th Anniversary: Return to Hogwarts",
+    "query_year": 2022,
+    "section": null,
+    "note": "Depois dos oito filmes."
+   },
+   {
+    "id": "hp-harry-potter-s-rie-hbo-t1",
+    "title": "Harry Potter (série HBO, T1)",
+    "year": "25 dez 2026",
+    "kind": "S",
+    "grade": "q",
+    "type": "tv",
+    "query": "Harry Potter",
+    "query_year": 2026,
+    "section": null,
+    "note": "Nova adaptação do primeiro livro. Vê quando quiseres.",
+    "upcoming": true,
+    "seasons": [
+     1,
+     1
+    ]
+   }
+  ]
+ },
+ {
+  "id": "got",
+  "name": "Westeros",
+  "color": "#9aa4ad",
+  "subtitle": "Game of Thrones e prequelas",
+  "why": "Game of Thrones primeiro: as prequelas assumem que conheces o mundo e as casas. Depois, House of the Dragon (200 anos antes) e A Knight of the Seven Kingdoms (100 anos antes), em qualquer ordem.",
+  "items": [
+   {
+    "id": "got-game-of-thrones-t1-t8",
+    "title": "Game of Thrones (T1–T8)",
+    "year": 2011,
+    "kind": "S",
+    "grade": "e",
+    "type": "tv",
+    "query": "Game of Thrones",
+    "query_year": 2011,
+    "section": null,
+    "seasons": [
+     1,
+     8
+    ]
+   },
+   {
+    "id": "got-house-of-the-dragon-t1-t3",
+    "title": "House of the Dragon (T1–T3)",
+    "year": 2022,
+    "kind": "S",
+    "grade": "e",
+    "type": "tv",
+    "query": "House of the Dragon",
+    "query_year": 2022,
+    "section": null,
+    "note": "A T3 estreou a 21 de junho de 2026.",
+    "seasons": [
+     1,
+     3
+    ]
+   },
+   {
+    "id": "got-a-knight-of-the-seven-kingdoms-t1",
+    "title": "A Knight of the Seven Kingdoms (T1)",
+    "year": 2026,
+    "kind": "S",
+    "grade": "r",
+    "type": "tv",
+    "query": "A Knight of the Seven Kingdoms",
+    "query_year": 2026,
+    "section": null,
+    "note": "Independente e mais leve. Estreou em janeiro de 2026.",
+    "seasons": [
+     1,
+     1
+    ]
+   }
+  ]
+ },
+ {
+  "id": "bb",
+  "name": "Breaking Bad",
+  "color": "#3e9b4f",
+  "subtitle": "Breaking Bad + Better Call Saul",
+  "why": "Better Call Saul é prequela, mas o final e várias cenas a preto e branco passam-se depois de Breaking Bad. Vê-a no fim, para não estragar nada.",
+  "items": [
+   {
+    "id": "bb-breaking-bad-t1-t5",
+    "title": "Breaking Bad (T1–T5)",
+    "year": 2008,
+    "kind": "S",
+    "grade": "e",
+    "type": "tv",
+    "query": "Breaking Bad",
+    "query_year": 2008,
+    "section": null,
+    "seasons": [
+     1,
+     5
+    ]
+   },
+   {
+    "id": "bb-el-camino",
+    "title": "El Camino",
+    "year": 2019,
+    "kind": "F",
+    "grade": "e",
+    "type": "movie",
+    "query": "El Camino",
+    "query_year": 2019,
+    "section": null,
+    "note": "Epílogo de Breaking Bad."
+   },
+   {
+    "id": "bb-better-call-saul-t1-t6",
+    "title": "Better Call Saul (T1–T6)",
+    "year": 2015,
+    "kind": "S",
+    "grade": "e",
+    "type": "tv",
+    "query": "Better Call Saul",
+    "query_year": 2015,
+    "section": null,
+    "note": "Depois de Breaking Bad e El Camino.",
+    "seasons": [
+     1,
+     6
+    ]
+   }
+  ]
+ },
+ {
+  "id": "yellowstone",
+  "name": "Yellowstone",
+  "color": "#b5652b",
+  "subtitle": "A família Dutton, de 1883 a hoje",
+  "why": "Começa por Yellowstone: as prequelas (1883, 1923) têm muito mais peso quando já conheces os Dutton de hoje e o rancho. A ordem abaixo segue as estreias: 1883 entra depois da T4, que tem flashbacks dela, e 1923 intercala com as duas metades da T5. Os spin-offs de 2026 continuam a história depois do final.",
+  "items": [
+   {
+    "id": "yellowstone-yellowstone-t1-t4",
+    "title": "Yellowstone (T1–T4)",
+    "year": 2018,
+    "kind": "S",
+    "grade": "e",
+    "type": "tv",
+    "query": "Yellowstone",
+    "query_year": 2018,
+    "section": "Série principal e prequelas",
+    "seasons": [
+     1,
+     4
+    ]
+   },
+   {
+    "id": "yellowstone-1883",
+    "title": "1883",
+    "year": 2021,
+    "kind": "S",
+    "grade": "e",
+    "type": "tv",
+    "query": "1883",
+    "query_year": 2021,
+    "section": "Série principal e prequelas",
+    "note": "<b>Depois da T4 de Yellowstone.</b> Minissérie fechada de 10 episódios: a viagem dos primeiros Dutton até ao Montana."
+   },
+   {
+    "id": "yellowstone-yellowstone-t5-parte-1-ep-1-8",
+    "title": "Yellowstone (T5, parte 1: ep. 1–8)",
+    "year": 2022,
+    "kind": "S",
+    "grade": "e",
+    "type": "tv",
+    "query": "Yellowstone",
+    "query_year": 2018,
+    "section": "Série principal e prequelas",
+    "seasons": [
+     5,
+     5
+    ],
+    "episodes": [
+     1,
+     8
+    ]
+   },
+   {
+    "id": "yellowstone-1923-t1",
+    "title": "1923 (T1)",
+    "year": 2022,
+    "kind": "S",
+    "grade": "e",
+    "type": "tv",
+    "query": "1923",
+    "query_year": 2022,
+    "section": "Série principal e prequelas",
+    "note": "Harrison Ford e Helen Mirren. Entre as duas metades da T5.",
+    "seasons": [
+     1,
+     1
+    ]
+   },
+   {
+    "id": "yellowstone-yellowstone-t5-parte-2-ep-9-14",
+    "title": "Yellowstone (T5, parte 2: ep. 9–14)",
+    "year": 2024,
+    "kind": "S",
+    "grade": "e",
+    "type": "tv",
+    "query": "Yellowstone",
+    "query_year": 2018,
+    "section": "Série principal e prequelas",
+    "note": "O final da série.",
+    "seasons": [
+     5,
+     5
+    ],
+    "episodes": [
+     9,
+     14
+    ]
+   },
+   {
+    "id": "yellowstone-1923-t2-final",
+    "title": "1923 (T2, final)",
+    "year": 2025,
+    "kind": "S",
+    "grade": "e",
+    "type": "tv",
+    "query": "1923",
+    "query_year": 2022,
+    "section": "Série principal e prequelas",
+    "seasons": [
+     2,
+     2
+    ]
+   },
+   {
+    "id": "yellowstone-marshals-a-yellowstone-story-t1",
+    "title": "Marshals: A Yellowstone Story (T1)",
+    "year": 2026,
+    "kind": "S",
+    "grade": "r",
+    "type": "tv",
+    "query": "Marshals: A Yellowstone Story",
+    "query_year": 2026,
+    "section": "Depois do final de Yellowstone",
+    "note": "O Kayce nos U.S. Marshals. Estreou a 1 de março de 2026 (CBS).",
+    "seasons": [
+     1,
+     1
+    ]
+   },
+   {
+    "id": "yellowstone-dutton-ranch-t1",
+    "title": "Dutton Ranch (T1)",
+    "year": 2026,
+    "kind": "S",
+    "grade": "e",
+    "type": "tv",
+    "query": "Dutton Ranch",
+    "query_year": 2026,
+    "section": "Depois do final de Yellowstone",
+    "note": "A continuação da Beth e do Rip, no Texas. Estreou a 15 de maio de 2026.",
+    "seasons": [
+     1,
+     1
+    ]
+   },
+   {
+    "id": "yellowstone-the-madison",
+    "title": "The Madison",
+    "year": 2026,
+    "kind": "S",
+    "grade": "q",
+    "type": "tv",
+    "query": "The Madison",
+    "query_year": 2026,
+    "section": "Universo Sheridan, à parte",
+    "note": "Michelle Pfeiffer e Kurt Russell, no Montana. Não é spin-off direto: vê quando quiseres."
+   },
+   {
+    "id": "yellowstone-lawmen-bass-reeves",
+    "title": "Lawmen: Bass Reeves",
+    "year": 2023,
+    "kind": "S",
+    "grade": "x",
+    "type": "tv",
+    "query": "Lawmen: Bass Reeves",
+    "query_year": 2023,
+    "section": "Universo Sheridan, à parte",
+    "note": "Começou como spin-off de 1883, mas acabou independente."
+   },
+   {
+    "id": "yellowstone-1944",
+    "title": "1944",
+    "year": "sem data",
+    "kind": "S",
+    "grade": "r",
+    "type": "tv",
+    "query": "1944",
+    "query_year": null,
+    "section": "Universo Sheridan, à parte",
+    "note": "Próxima prequela dos Dutton. Anunciada, sem data.",
+    "upcoming": true
+   }
+  ]
+ },
+ {
+  "id": "power",
+  "name": "Power",
+  "color": "#c8a24a",
+  "subtitle": "Ghost, Tommy e Kanan",
+  "why": "Começa pela série original: tudo o resto parte dela. Ghost continua logo a seguir ao final. Force segue o Tommy e o final cruza-se com Ghost, por isso fica para depois dela. Raising Kanan e Origins são prequelas nos anos 90; sabem melhor quando já sabes onde aquelas personagens vão parar.",
+  "items": [
+   {
+    "id": "power-power-t1-t6",
+    "title": "Power (T1–T6)",
+    "year": 2014,
+    "kind": "S",
+    "grade": "e",
+    "type": "tv",
+    "query": "Power",
+    "query_year": 2014,
+    "section": null,
+    "seasons": [
+     1,
+     6
+    ]
+   },
+   {
+    "id": "power-power-book-ii-ghost-t1-t4",
+    "title": "Power Book II: Ghost (T1–T4)",
+    "year": 2020,
+    "kind": "S",
+    "grade": "e",
+    "type": "tv",
+    "query": "Power Book II: Ghost",
+    "query_year": 2020,
+    "section": null,
+    "note": "<b>Começa minutos depois do final de Power.</b>",
+    "seasons": [
+     1,
+     4
+    ]
+   },
+   {
+    "id": "power-power-book-iv-force-t1-t3",
+    "title": "Power Book IV: Force (T1–T3)",
+    "year": 2022,
+    "kind": "S",
+    "grade": "r",
+    "type": "tv",
+    "query": "Power Book IV: Force",
+    "query_year": 2022,
+    "section": null,
+    "note": "O Tommy em Chicago. <b>Depois de Ghost</b>: o final liga-se a ela.",
+    "seasons": [
+     1,
+     3
+    ]
+   },
+   {
+    "id": "power-power-book-iii-raising-kanan-t1-t5",
+    "title": "Power Book III: Raising Kanan (T1–T5)",
+    "year": 2021,
+    "kind": "S",
+    "grade": "r",
+    "type": "tv",
+    "query": "Power Book III: Raising Kanan",
+    "query_year": 2021,
+    "section": null,
+    "note": "Prequela nos anos 90. Quando quiseres depois de Power. A T5 (final) estreou a 12 de junho de 2026.",
+    "seasons": [
+     1,
+     5
+    ]
+   },
+   {
+    "id": "power-power-origins",
+    "title": "Power: Origins",
+    "year": "sem data",
+    "kind": "S",
+    "grade": "r",
+    "type": "tv",
+    "query": "Power: Origins",
+    "query_year": null,
+    "section": null,
+    "note": "Ghost e Tommy em jovens. Em produção, sem data anunciada.",
+    "upcoming": true
+   }
+  ]
+ },
+ {
+  "id": "avatar",
+  "name": "Avatar (Pandora)",
+  "color": "#1aa3c9",
+  "subtitle": "James Cameron",
+  "why": "Ordem de estreia, que é também a ordem da história. Cada filme continua diretamente o anterior, por isso nenhum é opcional. Se puderes, vê-os em 3D ou na melhor TV que tiveres.",
+  "items": [
+   {
+    "id": "avatar-avatar",
+    "title": "Avatar",
+    "year": 2009,
+    "kind": "F",
+    "grade": "e",
+    "type": "movie",
+    "query": "Avatar",
+    "query_year": 2009,
+    "section": null
+   },
+   {
+    "id": "avatar-avatar-the-way-of-water",
+    "title": "Avatar: The Way of Water",
+    "year": 2022,
+    "kind": "F",
+    "grade": "e",
+    "type": "movie",
+    "query": "Avatar: The Way of Water",
+    "query_year": 2022,
+    "section": null
+   },
+   {
+    "id": "avatar-avatar-fire-and-ash",
+    "title": "Avatar: Fire and Ash",
+    "year": 2025,
+    "kind": "F",
+    "grade": "e",
+    "type": "movie",
+    "query": "Avatar: Fire and Ash",
+    "query_year": 2025,
+    "section": null,
+    "note": "Continua diretamente The Way of Water."
+   },
+   {
+    "id": "avatar-avatar-4",
+    "title": "Avatar 4",
+    "year": "21 dez 2029",
+    "kind": "F",
+    "grade": "e",
+    "type": "movie",
+    "query": "Avatar 4",
+    "query_year": 2029,
+    "section": null,
+    "upcoming": true
+   }
+  ]
+ },
+ {
+  "id": "aang",
+  "name": "Avatar: A Lenda de Aang",
+  "color": "#f08a24",
+  "subtitle": "Aang, Korra e o Mundo dos Avatares",
+  "why": "A série animada original é a base de tudo. Korra é a Avatar seguinte, 70 anos depois. O filme de 2026 mostra o Aang adulto e Seven Havens passa-se depois de Korra, por isso ambos vêm no fim. A versão live-action da Netflix é um remake da original: vê quando quiseres.",
+  "items": [
+   {
+    "id": "aang-avatar-the-last-airbender-t1-t3",
+    "title": "Avatar: The Last Airbender (T1–T3)",
+    "year": 2005,
+    "kind": "A",
+    "grade": "e",
+    "type": "tv",
+    "query": "Avatar: The Last Airbender",
+    "query_year": 2005,
+    "section": null,
+    "note": "Uma das melhores séries de animação de sempre.",
+    "seasons": [
+     1,
+     3
+    ]
+   },
+   {
+    "id": "aang-the-legend-of-korra-t1-t4",
+    "title": "The Legend of Korra (T1–T4)",
+    "year": 2012,
+    "kind": "A",
+    "grade": "e",
+    "type": "tv",
+    "query": "The Legend of Korra",
+    "query_year": 2012,
+    "section": null,
+    "note": "<b>Depois da original</b>: revela o futuro das personagens.",
+    "seasons": [
+     1,
+     4
+    ]
+   },
+   {
+    "id": "aang-the-legend-of-aang-the-last-airbender",
+    "title": "The Legend of Aang: The Last Airbender",
+    "year": 2026,
+    "kind": "A",
+    "grade": "e",
+    "type": "movie",
+    "query": "The Legend of Aang: The Last Airbender",
+    "query_year": 2026,
+    "section": null,
+    "note": "Filme com o Aang já adulto. Estreou em streaming (Paramount+)."
+   },
+   {
+    "id": "aang-avatar-seven-havens-t1",
+    "title": "Avatar: Seven Havens (T1)",
+    "year": 2026,
+    "kind": "A",
+    "grade": "r",
+    "type": "tv",
+    "query": "Avatar: Seven Havens",
+    "query_year": 2026,
+    "section": null,
+    "note": "Nova Avatar, depois de Korra. Estreou a 9 de outubro de 2026 (Paramount+).",
+    "seasons": [
+     1,
+     1
+    ]
+   },
+   {
+    "id": "aang-avatar-the-last-airbender-netflix-t1-t2",
+    "title": "Avatar: The Last Airbender (Netflix, T1–T2)",
+    "year": 2024,
+    "kind": "S",
+    "grade": "q",
+    "type": "tv",
+    "query": "Avatar: The Last Airbender",
+    "query_year": 2024,
+    "section": null,
+    "note": "Remake em imagem real da série original.",
+    "seasons": [
+     1,
+     2
+    ]
+   },
+   {
+    "id": "aang-the-last-airbender-shyamalan",
+    "title": "The Last Airbender (Shyamalan)",
+    "year": 2010,
+    "kind": "F",
+    "grade": "x",
+    "type": "movie",
+    "query": "The Last Airbender",
+    "query_year": 2010,
+    "section": null,
+    "note": "Fora de cânone. Podes saltar."
+   }
+  ]
+ },
+ {
+  "id": "twd",
+  "name": "The Walking Dead",
+  "color": "#8b7d5a",
+  "subtitle": "Série principal + spin-offs",
+  "why": "A série principal é a espinha. Os spin-offs pós-série continuam personagens específicas e devem vir depois. Fear the Walking Dead tem um cruzamento com a série principal na T4.",
+  "items": [
+   {
+    "id": "twd-the-walking-dead-t1-t8",
+    "title": "The Walking Dead (T1–T8)",
+    "year": 2010,
+    "kind": "S",
+    "grade": "e",
+    "type": "tv",
+    "query": "The Walking Dead",
+    "query_year": 2010,
+    "section": null,
+    "seasons": [
+     1,
+     8
+    ]
+   },
+   {
+    "id": "twd-fear-the-walking-dead-t1-t3",
+    "title": "Fear the Walking Dead (T1–T3)",
+    "year": 2015,
+    "kind": "S",
+    "grade": "q",
+    "type": "tv",
+    "query": "Fear the Walking Dead",
+    "query_year": 2015,
+    "section": null,
+    "note": "Começa no início do apocalipse; quando quiseres.",
+    "seasons": [
+     1,
+     3
+    ]
+   },
+   {
+    "id": "twd-fear-the-walking-dead-t4-t8",
+    "title": "Fear the Walking Dead (T4–T8)",
+    "year": 2018,
+    "kind": "S",
+    "grade": "r",
+    "type": "tv",
+    "query": "Fear the Walking Dead",
+    "query_year": 2015,
+    "section": null,
+    "note": "<b>Só depois da T8 de The Walking Dead</b>: o Morgan muda de série.",
+    "seasons": [
+     4,
+     8
+    ]
+   },
+   {
+    "id": "twd-the-walking-dead-t9-t11",
+    "title": "The Walking Dead (T9–T11)",
+    "year": 2018,
+    "kind": "S",
+    "grade": "e",
+    "type": "tv",
+    "query": "The Walking Dead",
+    "query_year": 2010,
+    "section": null,
+    "seasons": [
+     9,
+     11
+    ]
+   },
+   {
+    "id": "twd-the-walking-dead-world-beyond",
+    "title": "The Walking Dead: World Beyond",
+    "year": 2020,
+    "kind": "S",
+    "grade": "x",
+    "type": "tv",
+    "query": "The Walking Dead: World Beyond",
+    "query_year": 2020,
+    "section": null,
+    "note": "Liga-se a The Ones Who Live."
+   },
+   {
+    "id": "twd-tales-of-the-walking-dead",
+    "title": "Tales of the Walking Dead",
+    "year": 2022,
+    "kind": "S",
+    "grade": "x",
+    "type": "tv",
+    "query": "Tales of the Walking Dead",
+    "query_year": 2022,
+    "section": null
+   },
+   {
+    "id": "twd-the-walking-dead-dead-city-t1-t2",
+    "title": "The Walking Dead: Dead City (T1–T2)",
+    "year": 2023,
+    "kind": "S",
+    "grade": "r",
+    "type": "tv",
+    "query": "The Walking Dead: Dead City",
+    "query_year": 2023,
+    "section": null,
+    "note": "Depois da T11.",
+    "seasons": [
+     1,
+     2
+    ]
+   },
+   {
+    "id": "twd-the-walking-dead-daryl-dixon-t1-t3",
+    "title": "The Walking Dead: Daryl Dixon (T1–T3)",
+    "year": 2023,
+    "kind": "S",
+    "grade": "r",
+    "type": "tv",
+    "query": "The Walking Dead: Daryl Dixon",
+    "query_year": 2023,
+    "section": null,
+    "note": "Depois da T11.",
+    "seasons": [
+     1,
+     3
+    ]
+   },
+   {
+    "id": "twd-the-walking-dead-the-ones-who-live",
+    "title": "The Walking Dead: The Ones Who Live",
+    "year": 2024,
+    "kind": "S",
+    "grade": "e",
+    "type": "tv",
+    "query": "The Walking Dead: The Ones Who Live",
+    "query_year": 2024,
+    "section": null,
+    "note": "Fecha a história do Rick e da Michonne."
+   },
+   {
+    "id": "twd-the-walking-dead-daryl-dixon-t4-final",
+    "title": "The Walking Dead: Daryl Dixon (T4, final)",
+    "year": "2027",
+    "kind": "S",
+    "grade": "r",
+    "type": "tv",
+    "query": "The Walking Dead: Daryl Dixon",
+    "query_year": 2023,
+    "section": null,
+    "upcoming": true,
+    "seasons": [
+     4,
+     4
+    ]
+   }
+  ]
+ },
+ {
+  "id": "monster",
+  "name": "MonsterVerse",
+  "color": "#1fa58a",
+  "subtitle": "Godzilla e Kong",
+  "why": "Ordem de estreia. Monarch salta entre os anos 50 e 2015, e ganha em ser vista depois de Godzilla vs. Kong.",
+  "items": [
+   {
+    "id": "monster-godzilla",
+    "title": "Godzilla",
+    "year": 2014,
+    "kind": "F",
+    "grade": "e",
+    "type": "movie",
+    "query": "Godzilla",
+    "query_year": 2014,
+    "section": null
+   },
+   {
+    "id": "monster-kong-skull-island",
+    "title": "Kong: Skull Island",
+    "year": 2017,
+    "kind": "F",
+    "grade": "e",
+    "type": "movie",
+    "query": "Kong: Skull Island",
+    "query_year": 2017,
+    "section": null
+   },
+   {
+    "id": "monster-godzilla-king-of-the-monsters",
+    "title": "Godzilla: King of the Monsters",
+    "year": 2019,
+    "kind": "F",
+    "grade": "e",
+    "type": "movie",
+    "query": "Godzilla: King of the Monsters",
+    "query_year": 2019,
+    "section": null
+   },
+   {
+    "id": "monster-godzilla-vs-kong",
+    "title": "Godzilla vs. Kong",
+    "year": 2021,
+    "kind": "F",
+    "grade": "e",
+    "type": "movie",
+    "query": "Godzilla vs. Kong",
+    "query_year": 2021,
+    "section": null
+   },
+   {
+    "id": "monster-monarch-legacy-of-monsters-t1",
+    "title": "Monarch: Legacy of Monsters (T1)",
+    "year": 2023,
+    "kind": "S",
+    "grade": "r",
+    "type": "tv",
+    "query": "Monarch: Legacy of Monsters",
+    "query_year": 2023,
+    "section": null,
+    "seasons": [
+     1,
+     1
+    ]
+   },
+   {
+    "id": "monster-skull-island",
+    "title": "Skull Island",
+    "year": 2023,
+    "kind": "A",
+    "grade": "x",
+    "type": "tv",
+    "query": "Skull Island",
+    "query_year": 2023,
+    "section": null
+   },
+   {
+    "id": "monster-godzilla-x-kong-the-new-empire",
+    "title": "Godzilla x Kong: The New Empire",
+    "year": 2024,
+    "kind": "F",
+    "grade": "e",
+    "type": "movie",
+    "query": "Godzilla x Kong: The New Empire",
+    "query_year": 2024,
+    "section": null
+   },
+   {
+    "id": "monster-monarch-legacy-of-monsters-t2",
+    "title": "Monarch: Legacy of Monsters (T2)",
+    "year": 2026,
+    "kind": "S",
+    "grade": "r",
+    "type": "tv",
+    "query": "Monarch: Legacy of Monsters",
+    "query_year": 2023,
+    "section": null,
+    "note": "Estreou a 27 de fevereiro de 2026.",
+    "seasons": [
+     2,
+     2
+    ]
+   },
+   {
+    "id": "monster-godzilla-x-kong-supernova",
+    "title": "Godzilla x Kong: Supernova",
+    "year": "2027",
+    "kind": "F",
+    "grade": "e",
+    "type": "movie",
+    "query": "Godzilla x Kong: Supernova",
+    "query_year": 2027,
+    "section": null,
+    "upcoming": true
+   }
+  ]
+ },
+ {
+  "id": "alien",
+  "name": "Alien e Predator",
+  "color": "#7fd34e",
+  "subtitle": "Dois universos ligados",
+  "why": "Em Alien, a ordem de estreia é a ideal: as prequelas explicam mistérios que só têm graça depois de os viveres. Romulus e Alien: Earth passam-se perto do primeiro filme. Predator: Badlands já liga os dois universos através da Weyland-Yutani.",
+  "items": [
+   {
+    "id": "alien-alien",
+    "title": "Alien",
+    "year": 1979,
+    "kind": "F",
+    "grade": "e",
+    "type": "movie",
+    "query": "Alien",
+    "query_year": 1979,
+    "section": "Alien"
+   },
+   {
+    "id": "alien-aliens",
+    "title": "Aliens",
+    "year": 1986,
+    "kind": "F",
+    "grade": "e",
+    "type": "movie",
+    "query": "Aliens",
+    "query_year": 1986,
+    "section": "Alien"
+   },
+   {
+    "id": "alien-alien-3",
+    "title": "Alien 3",
+    "year": 1992,
+    "kind": "F",
+    "grade": "r",
+    "type": "movie",
+    "query": "Alien 3",
+    "query_year": 1992,
+    "section": "Alien"
+   },
+   {
+    "id": "alien-alien-resurrection",
+    "title": "Alien: Resurrection",
+    "year": 1997,
+    "kind": "F",
+    "grade": "x",
+    "type": "movie",
+    "query": "Alien: Resurrection",
+    "query_year": 1997,
+    "section": "Alien"
+   },
+   {
+    "id": "alien-prometheus",
+    "title": "Prometheus",
+    "year": 2012,
+    "kind": "F",
+    "grade": "r",
+    "type": "movie",
+    "query": "Prometheus",
+    "query_year": 2012,
+    "section": "Alien"
+   },
+   {
+    "id": "alien-alien-covenant",
+    "title": "Alien: Covenant",
+    "year": 2017,
+    "kind": "F",
+    "grade": "r",
+    "type": "movie",
+    "query": "Alien: Covenant",
+    "query_year": 2017,
+    "section": "Alien"
+   },
+   {
+    "id": "alien-alien-romulus",
+    "title": "Alien: Romulus",
+    "year": 2024,
+    "kind": "F",
+    "grade": "e",
+    "type": "movie",
+    "query": "Alien: Romulus",
+    "query_year": 2024,
+    "section": "Alien",
+    "note": "Entre Alien e Aliens."
+   },
+   {
+    "id": "alien-alien-earth-t1",
+    "title": "Alien: Earth (T1)",
+    "year": 2025,
+    "kind": "S",
+    "grade": "e",
+    "type": "tv",
+    "query": "Alien: Earth",
+    "query_year": 2025,
+    "section": "Alien",
+    "note": "Dois anos antes de Alien. A T2 está prevista para 2027.",
+    "seasons": [
+     1,
+     1
+    ]
+   },
+   {
+    "id": "alien-predator",
+    "title": "Predator",
+    "year": 1987,
+    "kind": "F",
+    "grade": "e",
+    "type": "movie",
+    "query": "Predator",
+    "query_year": 1987,
+    "section": "Predator"
+   },
+   {
+    "id": "alien-predator-2",
+    "title": "Predator 2",
+    "year": 1990,
+    "kind": "F",
+    "grade": "r",
+    "type": "movie",
+    "query": "Predator 2",
+    "query_year": 1990,
+    "section": "Predator"
+   },
+   {
+    "id": "alien-predators",
+    "title": "Predators",
+    "year": 2010,
+    "kind": "F",
+    "grade": "r",
+    "type": "movie",
+    "query": "Predators",
+    "query_year": 2010,
+    "section": "Predator"
+   },
+   {
+    "id": "alien-the-predator",
+    "title": "The Predator",
+    "year": 2018,
+    "kind": "F",
+    "grade": "x",
+    "type": "movie",
+    "query": "The Predator",
+    "query_year": 2018,
+    "section": "Predator"
+   },
+   {
+    "id": "alien-prey",
+    "title": "Prey",
+    "year": 2022,
+    "kind": "F",
+    "grade": "e",
+    "type": "movie",
+    "query": "Prey",
+    "query_year": 2022,
+    "section": "Predator",
+    "note": "Independente: um dos melhores da saga."
+   },
+   {
+    "id": "alien-predator-killer-of-killers",
+    "title": "Predator: Killer of Killers",
+    "year": 2025,
+    "kind": "A",
+    "grade": "r",
+    "type": "movie",
+    "query": "Predator: Killer of Killers",
+    "query_year": 2025,
+    "section": "Predator"
+   },
+   {
+    "id": "alien-predator-badlands",
+    "title": "Predator: Badlands",
+    "year": 2025,
+    "kind": "F",
+    "grade": "e",
+    "type": "movie",
+    "query": "Predator: Badlands",
+    "query_year": 2025,
+    "section": "Predator"
+   },
+   {
+    "id": "alien-alien-vs-predator",
+    "title": "Alien vs. Predator",
+    "year": 2004,
+    "kind": "F",
+    "grade": "x",
+    "type": "movie",
+    "query": "Alien vs. Predator",
+    "query_year": 2004,
+    "section": "Cruzamento (fora de cânone)"
+   },
+   {
+    "id": "alien-aliens-vs-predator-requiem",
+    "title": "Aliens vs. Predator: Requiem",
+    "year": 2007,
+    "kind": "F",
+    "grade": "x",
+    "type": "movie",
+    "query": "Aliens vs. Predator: Requiem",
+    "query_year": 2007,
+    "section": "Cruzamento (fora de cânone)"
+   }
+  ]
+ },
+ {
+  "id": "dune",
+  "name": "Dune",
+  "color": "#d98c3f",
+  "subtitle": "Arrakis",
+  "why": "A trilogia de Villeneuve conta a história completa de Paul. Dune: Prophecy passa-se 10 000 anos antes e entende-se melhor depois dos filmes.",
+  "items": [
+   {
+    "id": "dune-dune-part-one",
+    "title": "Dune: Part One",
+    "year": 2021,
+    "kind": "F",
+    "grade": "e",
+    "type": "movie",
+    "query": "Dune: Part One",
+    "query_year": 2021,
+    "section": null
+   },
+   {
+    "id": "dune-dune-part-two",
+    "title": "Dune: Part Two",
+    "year": 2024,
+    "kind": "F",
+    "grade": "e",
+    "type": "movie",
+    "query": "Dune: Part Two",
+    "query_year": 2024,
+    "section": null
+   },
+   {
+    "id": "dune-dune-prophecy-t1",
+    "title": "Dune: Prophecy (T1)",
+    "year": 2024,
+    "kind": "S",
+    "grade": "q",
+    "type": "tv",
+    "query": "Dune: Prophecy",
+    "query_year": 2024,
+    "section": null,
+    "note": "Origem das Bene Gesserit.",
+    "seasons": [
+     1,
+     1
+    ]
+   },
+   {
+    "id": "dune-dune-part-three",
+    "title": "Dune: Part Three",
+    "year": "18 dez 2026",
+    "kind": "F",
+    "grade": "e",
+    "type": "movie",
+    "query": "Dune: Part Three",
+    "query_year": 2026,
+    "section": null,
+    "note": "Adapta Dune Messiah.",
+    "upcoming": true
+   },
+   {
+    "id": "dune-dune-david-lynch",
+    "title": "Dune (David Lynch)",
+    "year": 1984,
+    "kind": "F",
+    "grade": "x",
+    "type": "movie",
+    "query": "Dune",
+    "query_year": 1984,
+    "section": null,
+    "note": "Curiosidade de culto."
+   }
+  ]
+ },
+ {
+  "id": "xmen",
+  "name": "X-Men (Fox)",
+  "color": "#e8a317",
+  "subtitle": "Antes de Deadpool & Wolverine",
+  "why": "Uma ordem que salta os filmes mais fracos e acaba em Logan e Deadpool 2, de onde se passa para Deadpool & Wolverine no MCU. Days of Future Past liga as duas gerações de atores.",
+  "items": [
+   {
+    "id": "xmen-x-men",
+    "title": "X-Men",
+    "year": 2000,
+    "kind": "F",
+    "grade": "e",
+    "type": "movie",
+    "query": "X-Men",
+    "query_year": 2000,
+    "section": null
+   },
+   {
+    "id": "xmen-x2",
+    "title": "X2",
+    "year": 2003,
+    "kind": "F",
+    "grade": "e",
+    "type": "movie",
+    "query": "X2",
+    "query_year": 2003,
+    "section": null
+   },
+   {
+    "id": "xmen-x-men-the-last-stand",
+    "title": "X-Men: The Last Stand",
+    "year": 2006,
+    "kind": "F",
+    "grade": "r",
+    "type": "movie",
+    "query": "X-Men: The Last Stand",
+    "query_year": 2006,
+    "section": null
+   },
+   {
+    "id": "xmen-x-men-origins-wolverine",
+    "title": "X-Men Origins: Wolverine",
+    "year": 2009,
+    "kind": "F",
+    "grade": "x",
+    "type": "movie",
+    "query": "X-Men Origins: Wolverine",
+    "query_year": 2009,
+    "section": null
+   },
+   {
+    "id": "xmen-x-men-first-class",
+    "title": "X-Men: First Class",
+    "year": 2011,
+    "kind": "F",
+    "grade": "e",
+    "type": "movie",
+    "query": "X-Men: First Class",
+    "query_year": 2011,
+    "section": null
+   },
+   {
+    "id": "xmen-the-wolverine",
+    "title": "The Wolverine",
+    "year": 2013,
+    "kind": "F",
+    "grade": "r",
+    "type": "movie",
+    "query": "The Wolverine",
+    "query_year": 2013,
+    "section": null
+   },
+   {
+    "id": "xmen-x-men-days-of-future-past",
+    "title": "X-Men: Days of Future Past",
+    "year": 2014,
+    "kind": "F",
+    "grade": "e",
+    "type": "movie",
+    "query": "X-Men: Days of Future Past",
+    "query_year": 2014,
+    "section": null
+   },
+   {
+    "id": "xmen-deadpool",
+    "title": "Deadpool",
+    "year": 2016,
+    "kind": "F",
+    "grade": "e",
+    "type": "movie",
+    "query": "Deadpool",
+    "query_year": 2016,
+    "section": null
+   },
+   {
+    "id": "xmen-x-men-apocalypse",
+    "title": "X-Men: Apocalypse",
+    "year": 2016,
+    "kind": "F",
+    "grade": "r",
+    "type": "movie",
+    "query": "X-Men: Apocalypse",
+    "query_year": 2016,
+    "section": null
+   },
+   {
+    "id": "xmen-logan",
+    "title": "Logan",
+    "year": 2017,
+    "kind": "F",
+    "grade": "e",
+    "type": "movie",
+    "query": "Logan",
+    "query_year": 2017,
+    "section": null,
+    "note": "Fecha a história de Wolverine."
+   },
+   {
+    "id": "xmen-deadpool-2",
+    "title": "Deadpool 2",
+    "year": 2018,
+    "kind": "F",
+    "grade": "e",
+    "type": "movie",
+    "query": "Deadpool 2",
+    "query_year": 2018,
+    "section": null
+   },
+   {
+    "id": "xmen-dark-phoenix",
+    "title": "Dark Phoenix",
+    "year": 2019,
+    "kind": "F",
+    "grade": "x",
+    "type": "movie",
+    "query": "Dark Phoenix",
+    "query_year": 2019,
+    "section": null
+   },
+   {
+    "id": "xmen-the-new-mutants",
+    "title": "The New Mutants",
+    "year": 2020,
+    "kind": "F",
+    "grade": "x",
+    "type": "movie",
+    "query": "The New Mutants",
+    "query_year": 2020,
+    "section": null
+   },
+   {
+    "id": "xmen-x-men-97",
+    "title": "X-Men '97",
+    "year": 2024,
+    "kind": "A",
+    "grade": "q",
+    "type": "tv",
+    "query": "X-Men '97",
+    "query_year": 2024,
+    "section": null,
+    "note": "Continua a série animada dos anos 90."
+   }
+  ]
+ },
+ {
+  "id": "conjuring",
+  "name": "The Conjuring",
+  "color": "#b23a48",
+  "subtitle": "Universo de terror Warren",
+  "why": "Ordem de estreia: é a que mantém os sustos e as revelações. Os filmes principais com os Warren são a espinha; os spin-offs alargam o universo.",
+  "items": [
+   {
+    "id": "conjuring-the-conjuring",
+    "title": "The Conjuring",
+    "year": 2013,
+    "kind": "F",
+    "grade": "e",
+    "type": "movie",
+    "query": "The Conjuring",
+    "query_year": 2013,
+    "section": null
+   },
+   {
+    "id": "conjuring-annabelle",
+    "title": "Annabelle",
+    "year": 2014,
+    "kind": "F",
+    "grade": "x",
+    "type": "movie",
+    "query": "Annabelle",
+    "query_year": 2014,
+    "section": null
+   },
+   {
+    "id": "conjuring-the-conjuring-2",
+    "title": "The Conjuring 2",
+    "year": 2016,
+    "kind": "F",
+    "grade": "e",
+    "type": "movie",
+    "query": "The Conjuring 2",
+    "query_year": 2016,
+    "section": null
+   },
+   {
+    "id": "conjuring-annabelle-creation",
+    "title": "Annabelle: Creation",
+    "year": 2017,
+    "kind": "F",
+    "grade": "r",
+    "type": "movie",
+    "query": "Annabelle: Creation",
+    "query_year": 2017,
+    "section": null
+   },
+   {
+    "id": "conjuring-the-nun",
+    "title": "The Nun",
+    "year": 2018,
+    "kind": "F",
+    "grade": "r",
+    "type": "movie",
+    "query": "The Nun",
+    "query_year": 2018,
+    "section": null,
+    "note": "Origem da freira de The Conjuring 2."
+   },
+   {
+    "id": "conjuring-the-curse-of-la-llorona",
+    "title": "The Curse of La Llorona",
+    "year": 2019,
+    "kind": "F",
+    "grade": "x",
+    "type": "movie",
+    "query": "The Curse of La Llorona",
+    "query_year": 2019,
+    "section": null
+   },
+   {
+    "id": "conjuring-annabelle-comes-home",
+    "title": "Annabelle Comes Home",
+    "year": 2019,
+    "kind": "F",
+    "grade": "r",
+    "type": "movie",
+    "query": "Annabelle Comes Home",
+    "query_year": 2019,
+    "section": null
+   },
+   {
+    "id": "conjuring-the-conjuring-the-devil-made-me-do-it",
+    "title": "The Conjuring: The Devil Made Me Do It",
+    "year": 2021,
+    "kind": "F",
+    "grade": "e",
+    "type": "movie",
+    "query": "The Conjuring: The Devil Made Me Do It",
+    "query_year": 2021,
+    "section": null
+   },
+   {
+    "id": "conjuring-the-nun-ii",
+    "title": "The Nun II",
+    "year": 2023,
+    "kind": "F",
+    "grade": "r",
+    "type": "movie",
+    "query": "The Nun II",
+    "query_year": 2023,
+    "section": null
+   },
+   {
+    "id": "conjuring-the-conjuring-last-rites",
+    "title": "The Conjuring: Last Rites",
+    "year": 2025,
+    "kind": "F",
+    "grade": "e",
+    "type": "movie",
+    "query": "The Conjuring: Last Rites",
+    "query_year": 2025,
+    "section": null,
+    "note": "O último caso dos Warren."
+   }
+  ]
+ },
+ {
+  "id": "apes",
+  "name": "Planeta dos Macacos",
+  "color": "#a0743c",
+  "subtitle": "Saga do César",
+  "why": "A trilogia do César conta uma história completa. Kingdom passa-se gerações depois. O clássico de 1968 fica melhor no fim: é para onde tudo caminha.",
+  "items": [
+   {
+    "id": "apes-rise-of-the-planet-of-the-apes",
+    "title": "Rise of the Planet of the Apes",
+    "year": 2011,
+    "kind": "F",
+    "grade": "e",
+    "type": "movie",
+    "query": "Rise of the Planet of the Apes",
+    "query_year": 2011,
+    "section": null
+   },
+   {
+    "id": "apes-dawn-of-the-planet-of-the-apes",
+    "title": "Dawn of the Planet of the Apes",
+    "year": 2014,
+    "kind": "F",
+    "grade": "e",
+    "type": "movie",
+    "query": "Dawn of the Planet of the Apes",
+    "query_year": 2014,
+    "section": null
+   },
+   {
+    "id": "apes-war-for-the-planet-of-the-apes",
+    "title": "War for the Planet of the Apes",
+    "year": 2017,
+    "kind": "F",
+    "grade": "e",
+    "type": "movie",
+    "query": "War for the Planet of the Apes",
+    "query_year": 2017,
+    "section": null
+   },
+   {
+    "id": "apes-kingdom-of-the-planet-of-the-apes",
+    "title": "Kingdom of the Planet of the Apes",
+    "year": 2024,
+    "kind": "F",
+    "grade": "e",
+    "type": "movie",
+    "query": "Kingdom of the Planet of the Apes",
+    "query_year": 2024,
+    "section": null
+   },
+   {
+    "id": "apes-planet-of-the-apes",
+    "title": "Planet of the Apes",
+    "year": 1968,
+    "kind": "F",
+    "grade": "r",
+    "type": "movie",
+    "query": "Planet of the Apes",
+    "query_year": 1968,
+    "section": null,
+    "note": "O clássico que inspirou tudo."
+   }
+  ]
+ },
+ {
+  "id": "jurassic",
+  "name": "Jurassic",
+  "color": "#4c9a2a",
+  "subtitle": "Park + World",
+  "why": "Ordem de estreia. A série animada Camp Cretaceous passa-se durante Jurassic World e liga-se a Fallen Kingdom.",
+  "items": [
+   {
+    "id": "jurassic-jurassic-park",
+    "title": "Jurassic Park",
+    "year": 1993,
+    "kind": "F",
+    "grade": "e",
+    "type": "movie",
+    "query": "Jurassic Park",
+    "query_year": 1993,
+    "section": null
+   },
+   {
+    "id": "jurassic-the-lost-world-jurassic-park",
+    "title": "The Lost World: Jurassic Park",
+    "year": 1997,
+    "kind": "F",
+    "grade": "e",
+    "type": "movie",
+    "query": "The Lost World: Jurassic Park",
+    "query_year": 1997,
+    "section": null
+   },
+   {
+    "id": "jurassic-jurassic-park-iii",
+    "title": "Jurassic Park III",
+    "year": 2001,
+    "kind": "F",
+    "grade": "r",
+    "type": "movie",
+    "query": "Jurassic Park III",
+    "query_year": 2001,
+    "section": null
+   },
+   {
+    "id": "jurassic-jurassic-world",
+    "title": "Jurassic World",
+    "year": 2015,
+    "kind": "F",
+    "grade": "e",
+    "type": "movie",
+    "query": "Jurassic World",
+    "query_year": 2015,
+    "section": null
+   },
+   {
+    "id": "jurassic-camp-cretaceous-t1-t5",
+    "title": "Camp Cretaceous (T1–T5)",
+    "year": 2020,
+    "kind": "A",
+    "grade": "q",
+    "type": "tv",
+    "query": "Jurassic World: Camp Cretaceous",
+    "query_year": 2020,
+    "section": null,
+    "note": "Entre Jurassic World e Fallen Kingdom.",
+    "seasons": [
+     1,
+     5
+    ]
+   },
+   {
+    "id": "jurassic-jurassic-world-fallen-kingdom",
+    "title": "Jurassic World: Fallen Kingdom",
+    "year": 2018,
+    "kind": "F",
+    "grade": "e",
+    "type": "movie",
+    "query": "Jurassic World: Fallen Kingdom",
+    "query_year": 2018,
+    "section": null
+   },
+   {
+    "id": "jurassic-jurassic-world-dominion",
+    "title": "Jurassic World Dominion",
+    "year": 2022,
+    "kind": "F",
+    "grade": "e",
+    "type": "movie",
+    "query": "Jurassic World Dominion",
+    "query_year": 2022,
+    "section": null
+   },
+   {
+    "id": "jurassic-chaos-theory",
+    "title": "Chaos Theory",
+    "year": 2024,
+    "kind": "A",
+    "grade": "q",
+    "type": "tv",
+    "query": "Jurassic World: Chaos Theory",
+    "query_year": 2024,
+    "section": null
+   },
+   {
+    "id": "jurassic-jurassic-world-rebirth",
+    "title": "Jurassic World Rebirth",
+    "year": 2025,
+    "kind": "F",
+    "grade": "r",
+    "type": "movie",
+    "query": "Jurassic World Rebirth",
+    "query_year": 2025,
+    "section": null,
+    "note": "Nova fase, pouco ligada aos anteriores."
+   }
+  ]
+ },
+ {
+  "id": "wick",
+  "name": "John Wick",
+  "color": "#6e6e78",
+  "subtitle": "High Table",
+  "why": "Ordem de estreia. Ballerina passa-se durante o capítulo 3 e funciona melhor logo a seguir a ele.",
+  "items": [
+   {
+    "id": "wick-john-wick",
+    "title": "John Wick",
+    "year": 2014,
+    "kind": "F",
+    "grade": "e",
+    "type": "movie",
+    "query": "John Wick",
+    "query_year": 2014,
+    "section": null
+   },
+   {
+    "id": "wick-john-wick-chapter-2",
+    "title": "John Wick: Chapter 2",
+    "year": 2017,
+    "kind": "F",
+    "grade": "e",
+    "type": "movie",
+    "query": "John Wick: Chapter 2",
+    "query_year": 2017,
+    "section": null
+   },
+   {
+    "id": "wick-john-wick-chapter-3-parabellum",
+    "title": "John Wick: Chapter 3 – Parabellum",
+    "year": 2019,
+    "kind": "F",
+    "grade": "e",
+    "type": "movie",
+    "query": "John Wick: Chapter 3 – Parabellum",
+    "query_year": 2019,
+    "section": null
+   },
+   {
+    "id": "wick-ballerina",
+    "title": "Ballerina",
+    "year": 2025,
+    "kind": "F",
+    "grade": "r",
+    "type": "movie",
+    "query": "Ballerina",
+    "query_year": 2025,
+    "section": null,
+    "note": "<b>Depois do Capítulo 3.</b>"
+   },
+   {
+    "id": "wick-john-wick-chapter-4",
+    "title": "John Wick: Chapter 4",
+    "year": 2023,
+    "kind": "F",
+    "grade": "e",
+    "type": "movie",
+    "query": "John Wick: Chapter 4",
+    "query_year": 2023,
+    "section": null
+   },
+   {
+    "id": "wick-the-continental",
+    "title": "The Continental",
+    "year": 2023,
+    "kind": "S",
+    "grade": "q",
+    "type": "tv",
+    "query": "The Continental: From the World of John Wick",
+    "query_year": 2023,
+    "section": null,
+    "note": "Prequela nos anos 70."
+   }
+  ]
+ },
+ {
+  "id": "fast",
+  "name": "Velocidade Furiosa",
+  "color": "#ff5a1f",
+  "subtitle": "A família Toretto",
+  "why": "A única armadilha: Tokyo Drift estreou em 3.º, mas passa-se depois do 6.º filme. Vê-o nessa posição, para a cena final fazer sentido.",
+  "items": [
+   {
+    "id": "fast-the-fast-and-the-furious",
+    "title": "The Fast and the Furious",
+    "year": 2001,
+    "kind": "F",
+    "grade": "e",
+    "type": "movie",
+    "query": "The Fast and the Furious",
+    "query_year": 2001,
+    "section": null
+   },
+   {
+    "id": "fast-2-fast-2-furious",
+    "title": "2 Fast 2 Furious",
+    "year": 2003,
+    "kind": "F",
+    "grade": "r",
+    "type": "movie",
+    "query": "2 Fast 2 Furious",
+    "query_year": 2003,
+    "section": null
+   },
+   {
+    "id": "fast-fast-furious",
+    "title": "Fast & Furious",
+    "year": 2009,
+    "kind": "F",
+    "grade": "e",
+    "type": "movie",
+    "query": "Fast & Furious",
+    "query_year": 2009,
+    "section": null
+   },
+   {
+    "id": "fast-fast-five",
+    "title": "Fast Five",
+    "year": 2011,
+    "kind": "F",
+    "grade": "e",
+    "type": "movie",
+    "query": "Fast Five",
+    "query_year": 2011,
+    "section": null
+   },
+   {
+    "id": "fast-fast-furious-6",
+    "title": "Fast & Furious 6",
+    "year": 2013,
+    "kind": "F",
+    "grade": "e",
+    "type": "movie",
+    "query": "Fast & Furious 6",
+    "query_year": 2013,
+    "section": null
+   },
+   {
+    "id": "fast-the-fast-and-the-furious-tokyo-drift",
+    "title": "The Fast and the Furious: Tokyo Drift",
+    "year": 2006,
+    "kind": "F",
+    "grade": "e",
+    "type": "movie",
+    "query": "The Fast and the Furious: Tokyo Drift",
+    "query_year": 2006,
+    "section": null,
+    "note": "<b>Ver aqui, depois do 6.</b>"
+   },
+   {
+    "id": "fast-furious-7",
+    "title": "Furious 7",
+    "year": 2015,
+    "kind": "F",
+    "grade": "e",
+    "type": "movie",
+    "query": "Furious 7",
+    "query_year": 2015,
+    "section": null
+   },
+   {
+    "id": "fast-the-fate-of-the-furious",
+    "title": "The Fate of the Furious",
+    "year": 2017,
+    "kind": "F",
+    "grade": "e",
+    "type": "movie",
+    "query": "The Fate of the Furious",
+    "query_year": 2017,
+    "section": null
+   },
+   {
+    "id": "fast-hobbs-shaw",
+    "title": "Hobbs & Shaw",
+    "year": 2019,
+    "kind": "F",
+    "grade": "q",
+    "type": "movie",
+    "query": "Hobbs & Shaw",
+    "query_year": 2019,
+    "section": null
+   },
+   {
+    "id": "fast-f9",
+    "title": "F9",
+    "year": 2021,
+    "kind": "F",
+    "grade": "e",
+    "type": "movie",
+    "query": "F9",
+    "query_year": 2021,
+    "section": null
+   },
+   {
+    "id": "fast-fast-x",
+    "title": "Fast X",
+    "year": 2023,
+    "kind": "F",
+    "grade": "e",
+    "type": "movie",
+    "query": "Fast X",
+    "query_year": 2023,
+    "section": null
+   }
+  ]
+ }
+]

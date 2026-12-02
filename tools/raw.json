@@ -1,0 +1,1878 @@
+[
+ {
+  "id": "mcu",
+  "n": "Marvel (MCU)",
+  "c": "#e23636",
+  "s": "Saga do Infinito + Saga do Multiverso",
+  "why": "Ordem de estreia: é como os filmes foram pensados para ser descobertos, e evita spoilers (por exemplo, Captain Marvel revela pormenores que só fazem sentido depois de Infinity War). As séries Disney+ entram onde estrearam; as essenciais preparam filmes seguintes.",
+  "L": [
+   [
+    "§",
+    "Saga do Infinito"
+   ],
+   [
+    "Iron Man",
+    2008,
+    "F",
+    "e"
+   ],
+   [
+    "The Incredible Hulk",
+    2008,
+    "F",
+    "r",
+    "O general Ross volta em Captain America: Brave New World."
+   ],
+   [
+    "Iron Man 2",
+    2010,
+    "F",
+    "e"
+   ],
+   [
+    "Thor",
+    2011,
+    "F",
+    "e"
+   ],
+   [
+    "Captain America: The First Avenger",
+    2011,
+    "F",
+    "e"
+   ],
+   [
+    "The Avengers",
+    2012,
+    "F",
+    "e"
+   ],
+   [
+    "Iron Man 3",
+    2013,
+    "F",
+    "e"
+   ],
+   [
+    "Thor: The Dark World",
+    2013,
+    "F",
+    "r",
+    "Apresenta uma das Joias do Infinito."
+   ],
+   [
+    "Captain America: The Winter Soldier",
+    2014,
+    "F",
+    "e"
+   ],
+   [
+    "Guardians of the Galaxy",
+    2014,
+    "F",
+    "e"
+   ],
+   [
+    "Avengers: Age of Ultron",
+    2015,
+    "F",
+    "e"
+   ],
+   [
+    "Ant-Man",
+    2015,
+    "F",
+    "e"
+   ],
+   [
+    "Captain America: Civil War",
+    2016,
+    "F",
+    "e"
+   ],
+   [
+    "Doctor Strange",
+    2016,
+    "F",
+    "e"
+   ],
+   [
+    "Guardians of the Galaxy Vol. 2",
+    2017,
+    "F",
+    "e"
+   ],
+   [
+    "Spider-Man: Homecoming",
+    2017,
+    "F",
+    "e"
+   ],
+   [
+    "Thor: Ragnarok",
+    2017,
+    "F",
+    "e"
+   ],
+   [
+    "Black Panther",
+    2018,
+    "F",
+    "e"
+   ],
+   [
+    "Avengers: Infinity War",
+    2018,
+    "F",
+    "e"
+   ],
+   [
+    "Ant-Man and the Wasp",
+    2018,
+    "F",
+    "e",
+    "A cena pós-créditos liga diretamente a Endgame."
+   ],
+   [
+    "Captain Marvel",
+    2019,
+    "F",
+    "e",
+    "<b>Ver antes de Endgame.</b>"
+   ],
+   [
+    "Avengers: Endgame",
+    2019,
+    "F",
+    "e"
+   ],
+   [
+    "Spider-Man: Far From Home",
+    2019,
+    "F",
+    "e"
+   ],
+   [
+    "§",
+    "Saga do Multiverso"
+   ],
+   [
+    "WandaVision",
+    2021,
+    "S",
+    "e",
+    "Prepara Doctor Strange 2 e Agatha."
+   ],
+   [
+    "The Falcon and the Winter Soldier",
+    2021,
+    "S",
+    "e",
+    "Prepara Captain America: Brave New World e Thunderbolts*."
+   ],
+   [
+    "Loki (T1)",
+    2021,
+    "S",
+    "e",
+    "A série que abre o multiverso: não saltes."
+   ],
+   [
+    "Black Widow",
+    2021,
+    "F",
+    "r",
+    "Passa-se logo depois de Civil War; prepara Thunderbolts*."
+   ],
+   [
+    "What If...? (T1–T3)",
+    2021,
+    "A",
+    "q",
+    "Histórias alternativas; quando quiseres depois de Endgame."
+   ],
+   [
+    "Shang-Chi and the Legend of the Ten Rings",
+    2021,
+    "F",
+    "e"
+   ],
+   [
+    "Eternals",
+    2021,
+    "F",
+    "r"
+   ],
+   [
+    "Hawkeye",
+    2021,
+    "S",
+    "r",
+    "Apresenta a Echo e traz o Kingpin."
+   ],
+   [
+    "Spider-Man: No Way Home",
+    2021,
+    "F",
+    "e",
+    "Ganha muito se já tiveres visto os Spider-Man de Tobey Maguire e Andrew Garfield."
+   ],
+   [
+    "Moon Knight",
+    2022,
+    "S",
+    "q"
+   ],
+   [
+    "Doctor Strange in the Multiverse of Madness",
+    2022,
+    "F",
+    "e",
+    "<b>Ver depois de WandaVision.</b>"
+   ],
+   [
+    "Ms. Marvel",
+    2022,
+    "S",
+    "r",
+    "<b>Ver antes de The Marvels.</b>"
+   ],
+   [
+    "Thor: Love and Thunder",
+    2022,
+    "F",
+    "r"
+   ],
+   [
+    "She-Hulk: Attorney at Law",
+    2022,
+    "S",
+    "q"
+   ],
+   [
+    "Werewolf by Night",
+    2022,
+    "E",
+    "q"
+   ],
+   [
+    "Black Panther: Wakanda Forever",
+    2022,
+    "F",
+    "e"
+   ],
+   [
+    "The Guardians of the Galaxy Holiday Special",
+    2022,
+    "E",
+    "q",
+    "Antes de Guardians Vol. 3."
+   ],
+   [
+    "Ant-Man and the Wasp: Quantumania",
+    2023,
+    "F",
+    "e"
+   ],
+   [
+    "Guardians of the Galaxy Vol. 3",
+    2023,
+    "F",
+    "e"
+   ],
+   [
+    "Secret Invasion",
+    2023,
+    "S",
+    "r"
+   ],
+   [
+    "Loki (T2)",
+    2023,
+    "S",
+    "e"
+   ],
+   [
+    "The Marvels",
+    2023,
+    "F",
+    "r"
+   ],
+   [
+    "Echo",
+    2024,
+    "S",
+    "q",
+    "Depois de Hawkeye."
+   ],
+   [
+    "Deadpool & Wolverine",
+    2024,
+    "F",
+    "e",
+    "Melhor ainda com Deadpool, Deadpool 2 e Logan antes (ver a linha X-Men)."
+   ],
+   [
+    "Agatha All Along",
+    2024,
+    "S",
+    "r",
+    "Depois de WandaVision."
+   ],
+   [
+    "Daredevil (Netflix, T1–T3)",
+    2015,
+    "S",
+    "r",
+    "Da era Netflix, mas é a base de Daredevil: Born Again. Vê antes dela."
+   ],
+   [
+    "Captain America: Brave New World",
+    2025,
+    "F",
+    "e"
+   ],
+   [
+    "Daredevil: Born Again (T1)",
+    2025,
+    "S",
+    "r"
+   ],
+   [
+    "Thunderbolts*",
+    2025,
+    "F",
+    "e"
+   ],
+   [
+    "Ironheart",
+    2025,
+    "S",
+    "r"
+   ],
+   [
+    "The Fantastic Four: First Steps",
+    2025,
+    "F",
+    "e",
+    "Passa-se noutro universo, mas é essencial para Doomsday."
+   ],
+   [
+    "Marvel Zombies",
+    2025,
+    "A",
+    "x"
+   ],
+   [
+    "Eyes of Wakanda",
+    2025,
+    "A",
+    "q"
+   ],
+   [
+    "Wonder Man",
+    2026,
+    "S",
+    "q"
+   ],
+   [
+    "Daredevil: Born Again (T2)",
+    2026,
+    "S",
+    "r"
+   ],
+   [
+    "Spider-Man: Brand New Day",
+    2026,
+    "F",
+    "e"
+   ],
+   [
+    "Avengers: Doomsday",
+    "18 dez 2026",
+    "F",
+    "e",
+    "Antes: Thunderbolts*, Fantastic Four: First Steps, Deadpool & Wolverine e Loki.",
+    1
+   ],
+   [
+    "Avengers: Secret Wars",
+    "17 dez 2027",
+    "F",
+    "e",
+    "",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "starwars",
+  "n": "Star Wars",
+  "c": "#f2c200",
+  "s": "Saga Skywalker + Disney+",
+  "why": "Começa pela trilogia original: protege a maior revelação do cinema. Depois vêm as prequelas e a era do Império. A trilogia final vem antes da \"Mandoverse\", que é onde a saga continua em 2026–27.",
+  "L": [
+   [
+    "§",
+    "Trilogia original"
+   ],
+   [
+    "Star Wars: A New Hope (IV)",
+    1977,
+    "F",
+    "e"
+   ],
+   [
+    "The Empire Strikes Back (V)",
+    1980,
+    "F",
+    "e"
+   ],
+   [
+    "Return of the Jedi (VI)",
+    1983,
+    "F",
+    "e"
+   ],
+   [
+    "§",
+    "Prequelas"
+   ],
+   [
+    "The Phantom Menace (I)",
+    1999,
+    "F",
+    "e"
+   ],
+   [
+    "Attack of the Clones (II)",
+    2002,
+    "F",
+    "e"
+   ],
+   [
+    "The Clone Wars (T1–T7)",
+    2008,
+    "A",
+    "r",
+    "A melhor série de Star Wars para muitos fãs. Vê entre o II e o III, ou depois do III. A temporada 7 coincide com Revenge of the Sith."
+   ],
+   [
+    "Revenge of the Sith (III)",
+    2005,
+    "F",
+    "e"
+   ],
+   [
+    "§",
+    "Era do Império"
+   ],
+   [
+    "Tales of the Jedi",
+    2022,
+    "A",
+    "q",
+    "Depois de The Clone Wars."
+   ],
+   [
+    "The Bad Batch (T1–T3)",
+    2021,
+    "A",
+    "r",
+    "Continua The Clone Wars."
+   ],
+   [
+    "Maul: Shadow Lord",
+    2026,
+    "A",
+    "r",
+    "Depois de The Clone Wars. Estreou a 6 de abril de 2026."
+   ],
+   [
+    "Solo: A Star Wars Story",
+    2018,
+    "F",
+    "q"
+   ],
+   [
+    "Obi-Wan Kenobi",
+    2022,
+    "S",
+    "r",
+    "Entre o III e o IV."
+   ],
+   [
+    "Andor (T1–T2)",
+    2022,
+    "S",
+    "e",
+    "Fecha diretamente em Rogue One: vê antes dele."
+   ],
+   [
+    "Rogue One",
+    2016,
+    "F",
+    "e",
+    "Acaba minutos antes de A New Hope."
+   ],
+   [
+    "Star Wars Rebels (T1–T4)",
+    2014,
+    "A",
+    "r",
+    "<b>Obrigatória antes de Ahsoka.</b>"
+   ],
+   [
+    "§",
+    "Trilogia final"
+   ],
+   [
+    "The Force Awakens (VII)",
+    2015,
+    "F",
+    "e"
+   ],
+   [
+    "The Last Jedi (VIII)",
+    2017,
+    "F",
+    "e"
+   ],
+   [
+    "The Rise of Skywalker (IX)",
+    2019,
+    "F",
+    "e"
+   ],
+   [
+    "§",
+    "Mandoverse (depois de Return of the Jedi)"
+   ],
+   [
+    "The Mandalorian (T1–T2)",
+    2019,
+    "S",
+    "e"
+   ],
+   [
+    "The Book of Boba Fett",
+    2021,
+    "S",
+    "e",
+    "<b>Entre a T2 e a T3 de The Mandalorian:</b> os episódios 5–7 continuam a história do Mando."
+   ],
+   [
+    "The Mandalorian (T3)",
+    2023,
+    "S",
+    "e"
+   ],
+   [
+    "Ahsoka (T1)",
+    2023,
+    "S",
+    "e",
+    "Depois de Rebels."
+   ],
+   [
+    "Skeleton Crew",
+    2024,
+    "S",
+    "q"
+   ],
+   [
+    "The Mandalorian and Grogu",
+    2026,
+    "F",
+    "e",
+    "Estreou a 22 de maio de 2026."
+   ],
+   [
+    "Ahsoka (T2)",
+    "20 jan 2027",
+    "S",
+    "e",
+    "",
+    1
+   ],
+   [
+    "§",
+    "Fora da linha principal"
+   ],
+   [
+    "The Acolyte",
+    2024,
+    "S",
+    "q",
+    "Cem anos antes das prequelas."
+   ],
+   [
+    "Star Wars: Visions",
+    2021,
+    "A",
+    "q",
+    "Antologia de anime; não é cânone."
+   ],
+   [
+    "Star Wars Resistance",
+    2018,
+    "A",
+    "x"
+   ]
+  ]
+ },
+ {
+  "id": "dcu",
+  "n": "DC (DCU de Gunn)",
+  "c": "#2f6bff",
+  "s": "Capítulo 1: Gods and Monsters",
+  "why": "O novo universo DC começou do zero em 2024. A ordem de estreia é também a ordem da história. The Suicide Squad e Peacemaker T1 são da era antiga, mas contam para a T2. A saga The Batman de Matt Reeves é um universo à parte.",
+  "L": [
+   [
+    "§",
+    "Antes de começar (era antiga, parcialmente canónica)"
+   ],
+   [
+    "The Suicide Squad",
+    2021,
+    "F",
+    "r",
+    "Apresenta o Peacemaker."
+   ],
+   [
+    "Peacemaker (T1)",
+    2022,
+    "S",
+    "r",
+    "Vê antes da T2."
+   ],
+   [
+    "§",
+    "DCU"
+   ],
+   [
+    "Creature Commandos",
+    2024,
+    "A",
+    "r",
+    "Primeira obra oficial do DCU."
+   ],
+   [
+    "Superman",
+    2025,
+    "F",
+    "e"
+   ],
+   [
+    "Peacemaker (T2)",
+    2025,
+    "S",
+    "e",
+    "Liga-se a Superman e prepara o futuro do DCU."
+   ],
+   [
+    "Supergirl",
+    2026,
+    "F",
+    "e",
+    "Estreou a 26 de junho de 2026."
+   ],
+   [
+    "Lanterns",
+    2026,
+    "S",
+    "e",
+    "8 episódios, de 16 de agosto a 4 de outubro de 2026."
+   ],
+   [
+    "Clayface",
+    2026,
+    "F",
+    "q",
+    "Terror, à parte do resto. Estreou a 11 de setembro de 2026."
+   ],
+   [
+    "Man of Tomorrow",
+    "2027",
+    "F",
+    "e",
+    "",
+    1
+   ],
+   [
+    "§",
+    "À parte: a saga The Batman (Matt Reeves)"
+   ],
+   [
+    "The Batman",
+    2022,
+    "F",
+    "e"
+   ],
+   [
+    "The Penguin",
+    2024,
+    "S",
+    "e",
+    "Entre The Batman e a Parte II."
+   ],
+   [
+    "The Batman Part II",
+    "2027",
+    "F",
+    "e",
+    "",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "lotr",
+  "n": "Terra Média",
+  "c": "#c9a227",
+  "s": "O Senhor dos Anéis + Hobbit",
+  "why": "Vê O Senhor dos Anéis primeiro, em versão estendida se tiveres tempo. O Hobbit é uma prequela mais leve, que funciona melhor depois. Rings of Power passa-se milhares de anos antes e tem continuidade própria.",
+  "L": [
+   [
+    "The Fellowship of the Ring",
+    2001,
+    "F",
+    "e",
+    "Prefere a versão estendida."
+   ],
+   [
+    "The Two Towers",
+    2002,
+    "F",
+    "e"
+   ],
+   [
+    "The Return of the King",
+    2003,
+    "F",
+    "e"
+   ],
+   [
+    "The Hobbit: An Unexpected Journey",
+    2012,
+    "F",
+    "r"
+   ],
+   [
+    "The Hobbit: The Desolation of Smaug",
+    2013,
+    "F",
+    "r"
+   ],
+   [
+    "The Hobbit: The Battle of the Five Armies",
+    2014,
+    "F",
+    "r"
+   ],
+   [
+    "The War of the Rohirrim",
+    2024,
+    "A",
+    "q",
+    "200 anos antes do Senhor dos Anéis."
+   ],
+   [
+    "The Rings of Power (T1–T3)",
+    2022,
+    "S",
+    "q",
+    "Segunda Era. A T3 estreou a 11 de novembro de 2026."
+   ],
+   [
+    "The Hunt for Gollum",
+    "2027",
+    "F",
+    "r",
+    "Entre O Hobbit e O Senhor dos Anéis; vê depois dos dois.",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "hp",
+  "n": "Mundo Mágico",
+  "c": "#8c5bd6",
+  "s": "Harry Potter + Monstros Fantásticos",
+  "why": "Os oito filmes de Harry Potter primeiro. Monstros Fantásticos é uma prequela que estraga menos e diz mais a quem já conhece o mundo. A série da HBO é uma nova adaptação, livro a livro, e não uma continuação.",
+  "L": [
+   [
+    "Harry Potter and the Philosopher's Stone",
+    2001,
+    "F",
+    "e"
+   ],
+   [
+    "Harry Potter and the Chamber of Secrets",
+    2002,
+    "F",
+    "e"
+   ],
+   [
+    "Harry Potter and the Prisoner of Azkaban",
+    2004,
+    "F",
+    "e"
+   ],
+   [
+    "Harry Potter and the Goblet of Fire",
+    2005,
+    "F",
+    "e"
+   ],
+   [
+    "Harry Potter and the Order of the Phoenix",
+    2007,
+    "F",
+    "e"
+   ],
+   [
+    "Harry Potter and the Half-Blood Prince",
+    2009,
+    "F",
+    "e"
+   ],
+   [
+    "Harry Potter and the Deathly Hallows: Part 1",
+    2010,
+    "F",
+    "e"
+   ],
+   [
+    "Harry Potter and the Deathly Hallows: Part 2",
+    2011,
+    "F",
+    "e"
+   ],
+   [
+    "Fantastic Beasts and Where to Find Them",
+    2016,
+    "F",
+    "r"
+   ],
+   [
+    "Fantastic Beasts: The Crimes of Grindelwald",
+    2018,
+    "F",
+    "r"
+   ],
+   [
+    "Fantastic Beasts: The Secrets of Dumbledore",
+    2022,
+    "F",
+    "r"
+   ],
+   [
+    "Harry Potter 20th Anniversary: Return to Hogwarts",
+    2022,
+    "D",
+    "q",
+    "Depois dos oito filmes."
+   ],
+   [
+    "Harry Potter (série HBO, T1)",
+    "25 dez 2026",
+    "S",
+    "q",
+    "Nova adaptação do primeiro livro. Vê quando quiseres.",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "got",
+  "n": "Westeros",
+  "c": "#9aa4ad",
+  "s": "Game of Thrones e prequelas",
+  "why": "Game of Thrones primeiro: as prequelas assumem que conheces o mundo e as casas. Depois, House of the Dragon (200 anos antes) e A Knight of the Seven Kingdoms (100 anos antes), em qualquer ordem.",
+  "L": [
+   [
+    "Game of Thrones (T1–T8)",
+    2011,
+    "S",
+    "e"
+   ],
+   [
+    "House of the Dragon (T1–T3)",
+    2022,
+    "S",
+    "e",
+    "A T3 estreou a 21 de junho de 2026."
+   ],
+   [
+    "A Knight of the Seven Kingdoms (T1)",
+    2026,
+    "S",
+    "r",
+    "Independente e mais leve. Estreou em janeiro de 2026."
+   ]
+  ]
+ },
+ {
+  "id": "bb",
+  "n": "Breaking Bad",
+  "c": "#3e9b4f",
+  "s": "Breaking Bad + Better Call Saul",
+  "why": "Better Call Saul é prequela, mas o final e várias cenas a preto e branco passam-se depois de Breaking Bad. Vê-a no fim, para não estragar nada.",
+  "L": [
+   [
+    "Breaking Bad (T1–T5)",
+    2008,
+    "S",
+    "e"
+   ],
+   [
+    "El Camino",
+    2019,
+    "F",
+    "e",
+    "Epílogo de Breaking Bad."
+   ],
+   [
+    "Better Call Saul (T1–T6)",
+    2015,
+    "S",
+    "e",
+    "Depois de Breaking Bad e El Camino."
+   ]
+  ]
+ },
+ {
+  "id": "yellowstone",
+  "n": "Yellowstone",
+  "c": "#b5652b",
+  "s": "A família Dutton, de 1883 a hoje",
+  "why": "Começa por Yellowstone: as prequelas (1883, 1923) têm muito mais peso quando já conheces os Dutton de hoje e o rancho. A ordem abaixo segue as estreias: 1883 entra depois da T4, que tem flashbacks dela, e 1923 intercala com as duas metades da T5. Os spin-offs de 2026 continuam a história depois do final.",
+  "L": [
+   [
+    "§",
+    "Série principal e prequelas"
+   ],
+   [
+    "Yellowstone (T1–T4)",
+    2018,
+    "S",
+    "e"
+   ],
+   [
+    "1883",
+    2021,
+    "S",
+    "e",
+    "<b>Depois da T4 de Yellowstone.</b> Minissérie fechada de 10 episódios: a viagem dos primeiros Dutton até ao Montana."
+   ],
+   [
+    "Yellowstone (T5, parte 1: ep. 1–8)",
+    2022,
+    "S",
+    "e"
+   ],
+   [
+    "1923 (T1)",
+    2022,
+    "S",
+    "e",
+    "Harrison Ford e Helen Mirren. Entre as duas metades da T5."
+   ],
+   [
+    "Yellowstone (T5, parte 2: ep. 9–14)",
+    2024,
+    "S",
+    "e",
+    "O final da série."
+   ],
+   [
+    "1923 (T2, final)",
+    2025,
+    "S",
+    "e"
+   ],
+   [
+    "§",
+    "Depois do final de Yellowstone"
+   ],
+   [
+    "Marshals: A Yellowstone Story (T1)",
+    2026,
+    "S",
+    "r",
+    "O Kayce nos U.S. Marshals. Estreou a 1 de março de 2026 (CBS)."
+   ],
+   [
+    "Dutton Ranch (T1)",
+    2026,
+    "S",
+    "e",
+    "A continuação da Beth e do Rip, no Texas. Estreou a 15 de maio de 2026."
+   ],
+   [
+    "§",
+    "Universo Sheridan, à parte"
+   ],
+   [
+    "The Madison",
+    2026,
+    "S",
+    "q",
+    "Michelle Pfeiffer e Kurt Russell, no Montana. Não é spin-off direto: vê quando quiseres."
+   ],
+   [
+    "Lawmen: Bass Reeves",
+    2023,
+    "S",
+    "x",
+    "Começou como spin-off de 1883, mas acabou independente."
+   ],
+   [
+    "1944",
+    "sem data",
+    "S",
+    "r",
+    "Próxima prequela dos Dutton. Anunciada, sem data.",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "power",
+  "n": "Power",
+  "c": "#c8a24a",
+  "s": "Ghost, Tommy e Kanan",
+  "why": "Começa pela série original: tudo o resto parte dela. Ghost continua logo a seguir ao final. Force segue o Tommy e o final cruza-se com Ghost, por isso fica para depois dela. Raising Kanan e Origins são prequelas nos anos 90; sabem melhor quando já sabes onde aquelas personagens vão parar.",
+  "L": [
+   [
+    "Power (T1–T6)",
+    2014,
+    "S",
+    "e"
+   ],
+   [
+    "Power Book II: Ghost (T1–T4)",
+    2020,
+    "S",
+    "e",
+    "<b>Começa minutos depois do final de Power.</b>"
+   ],
+   [
+    "Power Book IV: Force (T1–T3)",
+    2022,
+    "S",
+    "r",
+    "O Tommy em Chicago. <b>Depois de Ghost</b>: o final liga-se a ela."
+   ],
+   [
+    "Power Book III: Raising Kanan (T1–T5)",
+    2021,
+    "S",
+    "r",
+    "Prequela nos anos 90. Quando quiseres depois de Power. A T5 (final) estreou a 12 de junho de 2026."
+   ],
+   [
+    "Power: Origins",
+    "sem data",
+    "S",
+    "r",
+    "Ghost e Tommy em jovens. Em produção, sem data anunciada.",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "avatar",
+  "n": "Avatar (Pandora)",
+  "c": "#1aa3c9",
+  "s": "James Cameron",
+  "why": "Ordem de estreia, que é também a ordem da história. Cada filme continua diretamente o anterior, por isso nenhum é opcional. Se puderes, vê-os em 3D ou na melhor TV que tiveres.",
+  "L": [
+   [
+    "Avatar",
+    2009,
+    "F",
+    "e"
+   ],
+   [
+    "Avatar: The Way of Water",
+    2022,
+    "F",
+    "e"
+   ],
+   [
+    "Avatar: Fire and Ash",
+    2025,
+    "F",
+    "e",
+    "Continua diretamente The Way of Water."
+   ],
+   [
+    "Avatar 4",
+    "21 dez 2029",
+    "F",
+    "e",
+    "",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "aang",
+  "n": "Avatar: A Lenda de Aang",
+  "c": "#f08a24",
+  "s": "Aang, Korra e o Mundo dos Avatares",
+  "why": "A série animada original é a base de tudo. Korra é a Avatar seguinte, 70 anos depois. O filme de 2026 mostra o Aang adulto e Seven Havens passa-se depois de Korra, por isso ambos vêm no fim. A versão live-action da Netflix é um remake da original: vê quando quiseres.",
+  "L": [
+   [
+    "Avatar: The Last Airbender (T1–T3)",
+    2005,
+    "A",
+    "e",
+    "Uma das melhores séries de animação de sempre."
+   ],
+   [
+    "The Legend of Korra (T1–T4)",
+    2012,
+    "A",
+    "e",
+    "<b>Depois da original</b>: revela o futuro das personagens."
+   ],
+   [
+    "The Legend of Aang: The Last Airbender",
+    2026,
+    "A",
+    "e",
+    "Filme com o Aang já adulto. Estreou em streaming (Paramount+)."
+   ],
+   [
+    "Avatar: Seven Havens (T1)",
+    2026,
+    "A",
+    "r",
+    "Nova Avatar, depois de Korra. Estreou a 9 de outubro de 2026 (Paramount+)."
+   ],
+   [
+    "Avatar: The Last Airbender (Netflix, T1–T2)",
+    2024,
+    "S",
+    "q",
+    "Remake em imagem real da série original."
+   ],
+   [
+    "The Last Airbender (Shyamalan)",
+    2010,
+    "F",
+    "x",
+    "Fora de cânone. Podes saltar."
+   ]
+  ]
+ },
+ {
+  "id": "twd",
+  "n": "The Walking Dead",
+  "c": "#8b7d5a",
+  "s": "Série principal + spin-offs",
+  "why": "A série principal é a espinha. Os spin-offs pós-série continuam personagens específicas e devem vir depois. Fear the Walking Dead tem um cruzamento com a série principal na T4.",
+  "L": [
+   [
+    "The Walking Dead (T1–T8)",
+    2010,
+    "S",
+    "e"
+   ],
+   [
+    "Fear the Walking Dead (T1–T3)",
+    2015,
+    "S",
+    "q",
+    "Começa no início do apocalipse; quando quiseres."
+   ],
+   [
+    "Fear the Walking Dead (T4–T8)",
+    2018,
+    "S",
+    "r",
+    "<b>Só depois da T8 de The Walking Dead</b>: o Morgan muda de série."
+   ],
+   [
+    "The Walking Dead (T9–T11)",
+    2018,
+    "S",
+    "e"
+   ],
+   [
+    "The Walking Dead: World Beyond",
+    2020,
+    "S",
+    "x",
+    "Liga-se a The Ones Who Live."
+   ],
+   [
+    "Tales of the Walking Dead",
+    2022,
+    "S",
+    "x"
+   ],
+   [
+    "The Walking Dead: Dead City (T1–T2)",
+    2023,
+    "S",
+    "r",
+    "Depois da T11."
+   ],
+   [
+    "The Walking Dead: Daryl Dixon (T1–T3)",
+    2023,
+    "S",
+    "r",
+    "Depois da T11."
+   ],
+   [
+    "The Walking Dead: The Ones Who Live",
+    2024,
+    "S",
+    "e",
+    "Fecha a história do Rick e da Michonne."
+   ],
+   [
+    "The Walking Dead: Daryl Dixon (T4, final)",
+    "2027",
+    "S",
+    "r",
+    "",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "monster",
+  "n": "MonsterVerse",
+  "c": "#1fa58a",
+  "s": "Godzilla e Kong",
+  "why": "Ordem de estreia. Monarch salta entre os anos 50 e 2015, e ganha em ser vista depois de Godzilla vs. Kong.",
+  "L": [
+   [
+    "Godzilla",
+    2014,
+    "F",
+    "e"
+   ],
+   [
+    "Kong: Skull Island",
+    2017,
+    "F",
+    "e"
+   ],
+   [
+    "Godzilla: King of the Monsters",
+    2019,
+    "F",
+    "e"
+   ],
+   [
+    "Godzilla vs. Kong",
+    2021,
+    "F",
+    "e"
+   ],
+   [
+    "Monarch: Legacy of Monsters (T1)",
+    2023,
+    "S",
+    "r"
+   ],
+   [
+    "Skull Island",
+    2023,
+    "A",
+    "x"
+   ],
+   [
+    "Godzilla x Kong: The New Empire",
+    2024,
+    "F",
+    "e"
+   ],
+   [
+    "Monarch: Legacy of Monsters (T2)",
+    2026,
+    "S",
+    "r",
+    "Estreou a 27 de fevereiro de 2026."
+   ],
+   [
+    "Godzilla x Kong: Supernova",
+    "2027",
+    "F",
+    "e",
+    "",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "alien",
+  "n": "Alien e Predator",
+  "c": "#7fd34e",
+  "s": "Dois universos ligados",
+  "why": "Em Alien, a ordem de estreia é a ideal: as prequelas explicam mistérios que só têm graça depois de os viveres. Romulus e Alien: Earth passam-se perto do primeiro filme. Predator: Badlands já liga os dois universos através da Weyland-Yutani.",
+  "L": [
+   [
+    "§",
+    "Alien"
+   ],
+   [
+    "Alien",
+    1979,
+    "F",
+    "e"
+   ],
+   [
+    "Aliens",
+    1986,
+    "F",
+    "e"
+   ],
+   [
+    "Alien 3",
+    1992,
+    "F",
+    "r"
+   ],
+   [
+    "Alien: Resurrection",
+    1997,
+    "F",
+    "x"
+   ],
+   [
+    "Prometheus",
+    2012,
+    "F",
+    "r"
+   ],
+   [
+    "Alien: Covenant",
+    2017,
+    "F",
+    "r"
+   ],
+   [
+    "Alien: Romulus",
+    2024,
+    "F",
+    "e",
+    "Entre Alien e Aliens."
+   ],
+   [
+    "Alien: Earth (T1)",
+    2025,
+    "S",
+    "e",
+    "Dois anos antes de Alien. A T2 está prevista para 2027."
+   ],
+   [
+    "§",
+    "Predator"
+   ],
+   [
+    "Predator",
+    1987,
+    "F",
+    "e"
+   ],
+   [
+    "Predator 2",
+    1990,
+    "F",
+    "r"
+   ],
+   [
+    "Predators",
+    2010,
+    "F",
+    "r"
+   ],
+   [
+    "The Predator",
+    2018,
+    "F",
+    "x"
+   ],
+   [
+    "Prey",
+    2022,
+    "F",
+    "e",
+    "Independente: um dos melhores da saga."
+   ],
+   [
+    "Predator: Killer of Killers",
+    2025,
+    "A",
+    "r"
+   ],
+   [
+    "Predator: Badlands",
+    2025,
+    "F",
+    "e"
+   ],
+   [
+    "§",
+    "Cruzamento (fora de cânone)"
+   ],
+   [
+    "Alien vs. Predator",
+    2004,
+    "F",
+    "x"
+   ],
+   [
+    "Aliens vs. Predator: Requiem",
+    2007,
+    "F",
+    "x"
+   ]
+  ]
+ },
+ {
+  "id": "dune",
+  "n": "Dune",
+  "c": "#d98c3f",
+  "s": "Arrakis",
+  "why": "A trilogia de Villeneuve conta a história completa de Paul. Dune: Prophecy passa-se 10 000 anos antes e entende-se melhor depois dos filmes.",
+  "L": [
+   [
+    "Dune: Part One",
+    2021,
+    "F",
+    "e"
+   ],
+   [
+    "Dune: Part Two",
+    2024,
+    "F",
+    "e"
+   ],
+   [
+    "Dune: Prophecy (T1)",
+    2024,
+    "S",
+    "q",
+    "Origem das Bene Gesserit."
+   ],
+   [
+    "Dune: Part Three",
+    "18 dez 2026",
+    "F",
+    "e",
+    "Adapta Dune Messiah.",
+    1
+   ],
+   [
+    "Dune (David Lynch)",
+    1984,
+    "F",
+    "x",
+    "Curiosidade de culto."
+   ]
+  ]
+ },
+ {
+  "id": "xmen",
+  "n": "X-Men (Fox)",
+  "c": "#e8a317",
+  "s": "Antes de Deadpool & Wolverine",
+  "why": "Uma ordem que salta os filmes mais fracos e acaba em Logan e Deadpool 2, de onde se passa para Deadpool & Wolverine no MCU. Days of Future Past liga as duas gerações de atores.",
+  "L": [
+   [
+    "X-Men",
+    2000,
+    "F",
+    "e"
+   ],
+   [
+    "X2",
+    2003,
+    "F",
+    "e"
+   ],
+   [
+    "X-Men: The Last Stand",
+    2006,
+    "F",
+    "r"
+   ],
+   [
+    "X-Men Origins: Wolverine",
+    2009,
+    "F",
+    "x"
+   ],
+   [
+    "X-Men: First Class",
+    2011,
+    "F",
+    "e"
+   ],
+   [
+    "The Wolverine",
+    2013,
+    "F",
+    "r"
+   ],
+   [
+    "X-Men: Days of Future Past",
+    2014,
+    "F",
+    "e"
+   ],
+   [
+    "Deadpool",
+    2016,
+    "F",
+    "e"
+   ],
+   [
+    "X-Men: Apocalypse",
+    2016,
+    "F",
+    "r"
+   ],
+   [
+    "Logan",
+    2017,
+    "F",
+    "e",
+    "Fecha a história de Wolverine."
+   ],
+   [
+    "Deadpool 2",
+    2018,
+    "F",
+    "e"
+   ],
+   [
+    "Dark Phoenix",
+    2019,
+    "F",
+    "x"
+   ],
+   [
+    "The New Mutants",
+    2020,
+    "F",
+    "x"
+   ],
+   [
+    "X-Men '97",
+    2024,
+    "A",
+    "q",
+    "Continua a série animada dos anos 90."
+   ]
+  ]
+ },
+ {
+  "id": "conjuring",
+  "n": "The Conjuring",
+  "c": "#b23a48",
+  "s": "Universo de terror Warren",
+  "why": "Ordem de estreia: é a que mantém os sustos e as revelações. Os filmes principais com os Warren são a espinha; os spin-offs alargam o universo.",
+  "L": [
+   [
+    "The Conjuring",
+    2013,
+    "F",
+    "e"
+   ],
+   [
+    "Annabelle",
+    2014,
+    "F",
+    "x"
+   ],
+   [
+    "The Conjuring 2",
+    2016,
+    "F",
+    "e"
+   ],
+   [
+    "Annabelle: Creation",
+    2017,
+    "F",
+    "r"
+   ],
+   [
+    "The Nun",
+    2018,
+    "F",
+    "r",
+    "Origem da freira de The Conjuring 2."
+   ],
+   [
+    "The Curse of La Llorona",
+    2019,
+    "F",
+    "x"
+   ],
+   [
+    "Annabelle Comes Home",
+    2019,
+    "F",
+    "r"
+   ],
+   [
+    "The Conjuring: The Devil Made Me Do It",
+    2021,
+    "F",
+    "e"
+   ],
+   [
+    "The Nun II",
+    2023,
+    "F",
+    "r"
+   ],
+   [
+    "The Conjuring: Last Rites",
+    2025,
+    "F",
+    "e",
+    "O último caso dos Warren."
+   ]
+  ]
+ },
+ {
+  "id": "apes",
+  "n": "Planeta dos Macacos",
+  "c": "#a0743c",
+  "s": "Saga do César",
+  "why": "A trilogia do César conta uma história completa. Kingdom passa-se gerações depois. O clássico de 1968 fica melhor no fim: é para onde tudo caminha.",
+  "L": [
+   [
+    "Rise of the Planet of the Apes",
+    2011,
+    "F",
+    "e"
+   ],
+   [
+    "Dawn of the Planet of the Apes",
+    2014,
+    "F",
+    "e"
+   ],
+   [
+    "War for the Planet of the Apes",
+    2017,
+    "F",
+    "e"
+   ],
+   [
+    "Kingdom of the Planet of the Apes",
+    2024,
+    "F",
+    "e"
+   ],
+   [
+    "Planet of the Apes",
+    1968,
+    "F",
+    "r",
+    "O clássico que inspirou tudo."
+   ]
+  ]
+ },
+ {
+  "id": "jurassic",
+  "n": "Jurassic",
+  "c": "#4c9a2a",
+  "s": "Park + World",
+  "why": "Ordem de estreia. A série animada Camp Cretaceous passa-se durante Jurassic World e liga-se a Fallen Kingdom.",
+  "L": [
+   [
+    "Jurassic Park",
+    1993,
+    "F",
+    "e"
+   ],
+   [
+    "The Lost World: Jurassic Park",
+    1997,
+    "F",
+    "e"
+   ],
+   [
+    "Jurassic Park III",
+    2001,
+    "F",
+    "r"
+   ],
+   [
+    "Jurassic World",
+    2015,
+    "F",
+    "e"
+   ],
+   [
+    "Camp Cretaceous (T1–T5)",
+    2020,
+    "A",
+    "q",
+    "Entre Jurassic World e Fallen Kingdom."
+   ],
+   [
+    "Jurassic World: Fallen Kingdom",
+    2018,
+    "F",
+    "e"
+   ],
+   [
+    "Jurassic World Dominion",
+    2022,
+    "F",
+    "e"
+   ],
+   [
+    "Chaos Theory",
+    2024,
+    "A",
+    "q"
+   ],
+   [
+    "Jurassic World Rebirth",
+    2025,
+    "F",
+    "r",
+    "Nova fase, pouco ligada aos anteriores."
+   ]
+  ]
+ },
+ {
+  "id": "wick",
+  "n": "John Wick",
+  "c": "#6e6e78",
+  "s": "High Table",
+  "why": "Ordem de estreia. Ballerina passa-se durante o capítulo 3 e funciona melhor logo a seguir a ele.",
+  "L": [
+   [
+    "John Wick",
+    2014,
+    "F",
+    "e"
+   ],
+   [
+    "John Wick: Chapter 2",
+    2017,
+    "F",
+    "e"
+   ],
+   [
+    "John Wick: Chapter 3 – Parabellum",
+    2019,
+    "F",
+    "e"
+   ],
+   [
+    "Ballerina",
+    2025,
+    "F",
+    "r",
+    "<b>Depois do Capítulo 3.</b>"
+   ],
+   [
+    "John Wick: Chapter 4",
+    2023,
+    "F",
+    "e"
+   ],
+   [
+    "The Continental",
+    2023,
+    "S",
+    "q",
+    "Prequela nos anos 70."
+   ]
+  ]
+ },
+ {
+  "id": "fast",
+  "n": "Velocidade Furiosa",
+  "c": "#ff5a1f",
+  "s": "A família Toretto",
+  "why": "A única armadilha: Tokyo Drift estreou em 3.º, mas passa-se depois do 6.º filme. Vê-o nessa posição, para a cena final fazer sentido.",
+  "L": [
+   [
+    "The Fast and the Furious",
+    2001,
+    "F",
+    "e"
+   ],
+   [
+    "2 Fast 2 Furious",
+    2003,
+    "F",
+    "r"
+   ],
+   [
+    "Fast & Furious",
+    2009,
+    "F",
+    "e"
+   ],
+   [
+    "Fast Five",
+    2011,
+    "F",
+    "e"
+   ],
+   [
+    "Fast & Furious 6",
+    2013,
+    "F",
+    "e"
+   ],
+   [
+    "The Fast and the Furious: Tokyo Drift",
+    2006,
+    "F",
+    "e",
+    "<b>Ver aqui, depois do 6.</b>"
+   ],
+   [
+    "Furious 7",
+    2015,
+    "F",
+    "e"
+   ],
+   [
+    "The Fate of the Furious",
+    2017,
+    "F",
+    "e"
+   ],
+   [
+    "Hobbs & Shaw",
+    2019,
+    "F",
+    "q"
+   ],
+   [
+    "F9",
+    2021,
+    "F",
+    "e"
+   ],
+   [
+    "Fast X",
+    2023,
+    "F",
+    "e"
+   ]
+  ]
+ }
+]
